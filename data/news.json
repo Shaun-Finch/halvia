@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:56:41Z",
+ "updated": "2026-12-15T02:15:12Z",
  "sources": [
   "ScienceDaily (Hospitals and care)",
   "ScienceDaily (Medicines)",
@@ -19,916 +19,915 @@
   "Medical Xpress (Cosmetics and skin)",
   "Dermatology Times (Cosmetics and skin)",
   "Cosmetics Business (Cosmetics and skin)",
-  "Premium Beauty News (Cosmetics and skin)",
   "Healio Dermatology (Cosmetics and skin)"
  ],
  "top": [
-  "8f6e90825bb3",
-  "86869c90bb84",
-  "0e0f6ecbd32b",
-  "2d4c88f1d793",
-  "2eb82b198612"
+  "d02fdee68d1e",
+  "620bad847e61",
+  "b65654ba2d88",
+  "472011a1dede",
+  "9a2002e359a9"
  ],
  "items": [
   {
-   "title": "About 1 million Americans carry a genetic mutation that raises cancer risk: Most don't know it",
-   "url": "https://medicalxpress.com/news/2026-12-million-americans-genetic-mutation-cancer.html",
+   "title": "Informal care providers central to health systems but neglected in health policy, study finds",
+   "url": "https://medicalxpress.com/news/2026-12-central-health-neglected-policy.html",
    "source": "Medical Xpress",
-   "topic": "Biology",
-   "date": "2026-12-07T19:40:11Z",
-   "summary": "About 1 million Americans have Lynch syndrome, an inherited condition that most commonly raises their lifetime risk of colorectal, uterine and ovarian cancers, yet most remain unaware. Depending on the gene involved, lifetime cancer risks…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2025/cancer-1.jpg",
-   "id": "8f6e90825bb3"
+   "topic": "Hospitals and care",
+   "date": "2026-12-15T02:00:01Z",
+   "summary": "Family caregivers provide more than 75% of at-home care in Canada but go largely unseen in health policies, say Simon Fraser University researchers.",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/care-taker.jpg",
+   "id": "d02fdee68d1e"
   },
   {
-   "title": "Open-source AI software for automated processing of marine invertebrate cardiac data",
-   "url": "https://phys.org/news/2026-12-source-ai-software-automated-marine.html",
+   "title": "Targeted therapy leads to long-term remission in child with rare kidney cancer",
+   "url": "https://medicalxpress.com/news/2026-12-therapy-term-remission-child-rare.html",
+   "source": "Medical Xpress",
+   "topic": "Medicines",
+   "date": "2026-12-15T01:40:01Z",
+   "summary": "A child whose kidney cancer repeatedly returned despite chemotherapy and radiation therapy remains cancer-free seven years after beginning cancer gene–targeted treatment and two years after stopping it, according to a case report from…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/targeted-therapy-leads.jpg",
+   "id": "163d12c3f4cf"
+  },
+  {
+   "title": "Getting a new smartwatch for Christmas? Researchers warn against letting fitness targets take over",
+   "url": "https://medicalxpress.com/news/2026-12-smartwatch-christmas.html",
+   "source": "Medical Xpress",
+   "topic": "Hospitals and care",
+   "date": "2026-12-15T01:30:02Z",
+   "summary": "People receiving smartwatches or fitness trackers for Christmas, or planning to use them to get healthier in the new year, should think carefully about how they respond to the technology, according to new research.",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/smartwatch-2.jpg",
+   "id": "df532be1d7d1"
+  },
+  {
+   "title": "An existing drug may help researchers develop a treatment for a rare genetic disease of the nervous system",
+   "url": "https://medicalxpress.com/news/2026-12-drug-treatment-rare-genetic-disease.html",
+   "source": "Medical Xpress",
+   "topic": "Medicines",
+   "date": "2026-12-15T01:00:01Z",
+   "summary": "Researchers from Tel Aviv University and the University of Vienna have uncovered how a genetic change disrupts the electrical activity of nerve cells. In a screening of approximately 1,500 existing drugs, they identified some that reduced…",
+   "image": "https://scx2.b-cdn.net/gfx/news/2026/an-existing-drug-may-h.jpg",
+   "id": "83e2f4e972f4"
+  },
+  {
+   "title": "Newly discovered trick for controlling light in fish could inspire smart materials",
+   "url": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
    "source": "Phys.org",
    "topic": "Biology",
-   "date": "2026-12-07T19:40:06Z",
-   "summary": "Changes in the heart rates of marine invertebrates can reflect their physiological responses to environmental factors such as water temperature and pollutants, serving as an important indicator for assessing ecological health. The Division…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lingnan-university-co-1.jpg",
-   "id": "87d9abe3f8b6"
+   "date": "2026-12-15T00:40:04Z",
+   "summary": "From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/newly-discovered-trick.jpg",
+   "id": "620bad847e61"
   },
   {
-   "title": "Kids in therapy feel safer and more engaged when their therapist makes it fun",
-   "url": "https://medicalxpress.com/news/2026-12-kids-therapy-safer-engaged-therapist.html",
+   "title": "Ibrutinib treatment slows disease progression over the long term in older patients with chronic lymphocytic leukemia",
+   "url": "https://medicalxpress.com/news/2026-12-ibrutinib-treatment-disease-term-older.html",
    "source": "Medical Xpress",
    "topic": "Hospitals and care",
-   "date": "2026-12-07T19:40:04Z",
-   "summary": "Children with developmental delays or a diagnosis such as autism often need extra support to keep up with other kids their age.",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/child-with-therapist.jpg",
-   "id": "25dab6e24f86"
+   "date": "2026-12-15T00:40:01Z",
+   "summary": "In older patients with chronic lymphocytic leukemia (CLL), ibrutinib outperformed chemoimmunotherapy, improving progression-free survival over the long term across CLL subgroups. The findings, presented today at the 68th American Society…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/capsule-1.jpg",
+   "id": "732adf85e138"
   },
   {
-   "title": "Cancer-linked mutation can lengthen short telomeres and rescue blood stem cells",
-   "url": "https://medicalxpress.com/news/2026-12-cancer-linked-mutation-lengthen-short.html",
-   "source": "Medical Xpress",
-   "topic": "Biology",
-   "date": "2026-12-07T19:20:12Z",
-   "summary": "An acquired mutation that restores the levels of telomerase, an enzyme that supports the length of telomeres, and that has been associated with cancer was found to have protective effects for hematopoietic stem cells, which produce blood…",
-   "image": "https://scx2.b-cdn.net/gfx/news/2026/mutation-seen-with-tel-1.jpg",
-   "id": "8c58ff27489d"
-  },
-  {
-   "title": "Discovery of lymphatic development gene may offer new clues to cancer spread",
-   "url": "https://medicalxpress.com/news/2026-12-discovery-lymphatic-gene-clues-cancer.html",
-   "source": "Medical Xpress",
-   "topic": "Biology",
-   "date": "2026-12-07T19:20:06Z",
-   "summary": "Researchers at Peter Mac's Hogan Lab have identified a key gene responsible for developing our lymphatic system, opening opportunities to control this process. They found that a gene called MEOX1 helps build the lymphatic system. Often…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/discovery-of-lymphatic.jpg",
-   "id": "5b45c6374328"
-  },
-  {
-   "title": "How our attention scans visual space",
-   "url": "https://medicalxpress.com/news/2026-12-attention-scans-visual-space.html",
+   "title": "Drug use not linked to increased mortality in patients with rheumatoid arthritis and lung cancer",
+   "url": "https://medicalxpress.com/news/2026-12-drug-linked-mortality-patients-rheumatoid.html",
    "source": "Medical Xpress",
    "topic": "Hospitals and care",
-   "date": "2026-12-07T19:07:05Z",
-   "summary": "Where is the key? When we search for it on a cluttered desk, attention helps us pick it out from the surrounding objects. Rather than covering the visual field uniformly, attention samples it rhythmically. A research team from University…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-our-attention-scan.jpg",
-   "id": "93ef15a51b72"
+   "date": "2026-12-15T00:20:01Z",
+   "summary": "Disease-modifying antirheumatic drug (DMARD) use during the first year after lung cancer diagnosis is not associated with increased mortality among U.S. veterans with rheumatoid arthritis (RA) and lung cancer, according to a study…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/lung-cancer-1.jpg",
+   "id": "1509eb725bcd"
   },
   {
-   "title": "Genetic testing for melanoma could save lives",
-   "url": "https://medicalxpress.com/news/2026-12-genetic-melanoma.html",
+   "title": "Male infertility is linked to twice the risk of testicular cancer",
+   "url": "https://medicalxpress.com/news/2026-12-male-infertility-linked-testicular-cancer.html",
    "source": "Medical Xpress",
    "topic": "Hospitals and care",
-   "date": "2026-12-07T19:00:09Z",
-   "summary": "Researchers have unlocked a better way to detect high-risk melanoma patients and their families through a genetic testing clinic, and a University of Queensland study shows it could slash waiting times and save more lives. The clinic…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/genetic-testing.jpg",
-   "id": "486ed816c8db"
+   "date": "2026-12-15T00:10:01Z",
+   "summary": "In an editorial published in Human Reproduction Update, Professor Hagai Levine of the Hebrew University of Jerusalem and Professor John Aitken of the University of Newcastle in Australia examine what male infertility may signal about a…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/middle-age-man.jpg",
+   "id": "97fd51fcf878"
   },
   {
-   "title": "Dietary exposure to common food contaminants linked to hypertension, diabetes and cardiovascular disease",
-   "url": "https://medicalxpress.com/news/2026-12-dietary-exposure-common-food-contaminants.html",
+   "title": "Body composition influences risk across steatotic liver diseases",
+   "url": "https://medicalxpress.com/news/2026-12-body-composition-steatotic-liver-diseases.html",
    "source": "Medical Xpress",
    "topic": "Hospitals and care",
-   "date": "2026-12-07T19:00:06Z",
-   "summary": "Dietary exposure to several contaminants associated with food processing and food packaging materials was linked to a higher incidence of hypertension, type 2 diabetes and cardiovascular disease, according to a large prospective cohort…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dietary-exposure-to-co.jpg",
-   "id": "202f8dc01245"
+   "date": "2026-12-15T00:00:03Z",
+   "summary": "Fat-to-muscle ratio is independently associated with risk across the spectrum of steatotic liver disease (SLD), according to a study published online Dec. 9 in PLOS One.",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/body-composition.jpg",
+   "id": "d9629bca9f1f"
   },
   {
-   "title": "School health centers boost learning time and attendance, study finds",
-   "url": "https://medicalxpress.com/news/2026-12-school-health-centers-boost.html",
+   "title": "Infertility an early clue to a man's long-term health",
+   "url": "https://medicalxpress.com/news/2026-12-infertility-early-clue-term-health.html",
    "source": "Medical Xpress",
    "topic": "Hospitals and care",
-   "date": "2026-12-07T18:40:11Z",
-   "summary": "A University of Vermont research team has published a first-of-its-kind study on school-based health centers in an article that could have meaningful implications for future state policy.",
-   "image": "https://scx2.b-cdn.net/gfx/news/2026/school-health-centers.jpg",
-   "id": "79eb28c855a0"
+   "date": "2026-12-15T00:00:01Z",
+   "summary": "Men with infertility had about twice the risk of developing testicular cancer as men without fertility problems, according to a major review led by UNSW Sydney. Testicular cancer is rare, so the chance of any one man developing it remains…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2025/man-walking.jpg",
+   "id": "a3d98e080f1c"
   },
   {
-   "title": "How old is your brain? For anxious young people, it's slightly older than their age would suggest",
-   "url": "https://medicalxpress.com/news/2026-12-brain-anxious-young-people-slightly.html",
-   "source": "Medical Xpress",
-   "topic": "Biology",
-   "date": "2026-12-07T18:40:06Z",
-   "summary": "If you place a brain scan of a teenager next to one of someone in their 20s, you can see clear differences. Between the ages of 10 and 25, the brain undergoes a major restructuring, following a remarkably predictable pattern. So…",
-   "image": "https://scx2.b-cdn.net/gfx/news/2026/how-old-is-your-brain.jpg",
-   "id": "daa8cf5983e7"
-  },
-  {
-   "title": "BASF secures FairWild certification for shea butter emollient",
-   "url": "https://www.premiumbeautynews.com/en/basf-secures-fairwild,28651",
-   "source": "Premium Beauty News",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T18:38:42Z",
-   "summary": "BASF has obtained FairWild certification for Cegesoft SB 45 TR, a naturally derived shea butter emollient for personal care applications. The certification strengthens the company's portfolio of responsibly sourced ingredients. Following…",
-   "image": "",
-   "id": "ea8b22354fc4"
-  },
-  {
-   "title": "Gentle electrical pulse helps people eat less, study finds",
-   "url": "https://medicalxpress.com/news/2026-12-gentle-electrical-pulse-people.html",
-   "source": "Medical Xpress",
-   "topic": "Biology",
-   "date": "2026-12-07T18:20:08Z",
-   "summary": "Cornell Tech researchers have found that a gentle electrical pulse could influence how much you eat, without requiring you to think about it, by stimulating a nerve that connects the brain with the body's internal organs.",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/gentle-electrical-puls.jpg",
-   "id": "cb5aa790c5fa"
-  },
-  {
-   "title": "Heart failure drugs may also improve heart valve function, imaging study suggests",
-   "url": "https://medicalxpress.com/news/2026-12-heart-failure-drugs-valve-function.html",
-   "source": "Medical Xpress",
-   "topic": "Medicines",
-   "date": "2026-12-07T18:20:06Z",
-   "summary": "The lifetime risk for developing heart failure is about 25%, with a sharp increase in incidence after the age of 70 years. Nearly half of all cases of heart failure have preserved ejection fraction (HFpEF). In HFpEF, the left ventricle…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/heart-imaging.jpg",
-   "id": "c8c92df29f19"
-  },
-  {
-   "title": "Exploring brain activity linked to aggression",
-   "url": "https://medicalxpress.com/news/2026-12-exploring-brain-linked-aggression.html",
-   "source": "Medical Xpress",
-   "topic": "Biology",
-   "date": "2026-12-07T18:00:15Z",
-   "summary": "In a new study in eNeuro, researchers led by Antonio Aubry of the Icahn School of Medicine at Mount Sinai used mice to explore brain activity linked to aggressive behavior.",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2024/brain-activity.jpg",
-   "id": "4b535f4ab725"
-  },
-  {
-   "title": "Turbo for molecular imaging of tissues: Plasma beams speed sample prep",
-   "url": "https://phys.org/news/2026-12-turbo-molecular-imaging-tissues-plasma.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-07T18:00:03Z",
-   "summary": "Cryo-electron tomography (cryo-ET) is a powerful technique that lets scientists watch proteins and other molecular machines at work inside cells and tissues. The method keeps getting better, allowing researchers to study ever larger and…",
-   "image": "https://scx2.b-cdn.net/gfx/news/2026/turbo-for-molecular-im.jpg",
-   "id": "86869c90bb84"
-  },
-  {
-   "title": "Wild grass gene helps wheat resist stem rust strains from around the world",
-   "url": "https://phys.org/news/2026-12-wild-grass-gene-wheat-resist.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-07T17:20:15Z",
-   "summary": "Wheat growers have fought rust for as long as there's been wheat on the plains. Now Kansas State University researchers have worked out how one of the most dependable rust-resistance genes in wheat does its job and why the disease hasn't…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/wheat-1.jpg",
-   "id": "ba29600ba328"
-  },
-  {
-   "title": "Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome",
-   "url": "https://www.newscientist.com/article/2602921-vagus-nerve-stimulation-may-reduce-epilepsy-seizures-via-the-gut-microbiome/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-   "source": "New Scientist",
-   "topic": "Biology",
-   "date": "2026-12-07T17:00:00Z",
-   "summary": "Vagus nerve stimulation can prevent seizures in people with epilepsy, and now we may have a clearer idea of how it works",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323401258.jpg",
-   "id": "7e719561da7e"
-  },
-  {
-   "title": "Little loops show big promise for protein engineering",
-   "url": "https://phys.org/news/2026-12-loops-big-protein.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-07T16:40:01Z",
-   "summary": "Death, division or differentiation. The fate and function of our cells depend on information received from a complex network of signaling pathways, powered by the interactions of many different proteins and other molecules. Examining these…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/little-loops-show-big.jpg",
-   "id": "1afb3aea240a"
-  },
-  {
-   "title": "AI skin cancer detection apps missed accuracy benchmarks",
-   "url": "https://www.healio.com/news/dermatology/20261207/ai-skin-cancer-detection-apps-missed-accuracy-benchmarks",
-   "source": "Healio Dermatology",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T16:22:18Z",
-   "summary": "Publicly available AI-based skin cancer applications demonstrated widely variable and unreliable sensitivity and specificity for screening or triaging skin lesions, according to a study. The study, published in the Annals of Internal…",
-   "image": "https://www.healio.com/~/media/slack-news/dermatology/misc/infographics/2026/12_december/derm1226zhang_graphic_01.jpg",
-   "id": "0e0f6ecbd32b"
-  },
-  {
-   "title": "Giraffes segregate by sex and age, and their social lives change with the seasons",
-   "url": "https://phys.org/news/2026-12-giraffes-segregate-sex-age-social.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-07T16:00:06Z",
-   "summary": "Eight years of observations of nearly 2,000 wild giraffes in Tanzania revealed strong sexual and age-class segregation and showed how their social relationships, habitat use and human disturbance interact.",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/giraffes-segregate-by-1.jpg",
-   "id": "08e0e6a82f66"
-  },
-  {
-   "title": "Why the health benefits of ‘sleep divorce’ are not what they seem",
-   "url": "https://www.newscientist.com/article/2595233-why-the-health-benefits-of-sleep-divorce-are-not-what-they-seem/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-   "source": "New Scientist",
-   "topic": "Hospitals and care",
-   "date": "2026-12-07T16:00:00Z",
-   "summary": "More people than ever are sleeping alone, but that may not be a good thing. Now, research is revealing what many have long known – the upsides of snoozing with our nearest and dearest",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321282164.jpg",
-   "id": "2d4c88f1d793"
-  },
-  {
-   "title": "Study provides first high-density genotyping resource for Southeast Asian pines",
-   "url": "https://phys.org/news/2026-12-high-density-genotyping-resource-southeast.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-07T15:20:03Z",
-   "summary": "Pines are important timber trees, but their enormous, repetitive genomes make genetic analysis challenging. Although single nucleotide polymorphism (SNP) panels have been developed for Mediterranean and North American pines, there has been…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/study-provides-first-h.jpg",
-   "id": "ef27209ac57f"
-  },
-  {
-   "title": "Beauty Brand Formula Ltd mission supported by Silverson High Shear Mixers",
-   "url": "https://www.cosmeticsbusiness.com/beauty-brand-formula-ltd-mission-supported-by-silverson",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T15:16:00Z",
-   "summary": "Beauty Brand Formula Ltd is a New Zealand-based beauty industry consultancy, founded to support cosmetic brands in creating high-quality, safe and compliant products in an increasingly complex and regulated industry",
-   "image": "",
-   "id": "56da7c0c810e"
-  },
-  {
-   "title": "Grammar of life: How AI creates new genetic switches",
-   "url": "https://phys.org/news/2026-12-grammar-life-ai-genetic.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-07T13:10:04Z",
-   "summary": "A neuron, a liver cell and an immune cell perform fundamentally different tasks—yet they carry essentially the same genetic information. What distinguishes them is which genes are active, when they are switched on and to what extent. This…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2024/neuron.jpg",
-   "id": "9b5b019f0836"
-  },
-  {
-   "title": "DEA limits kratom derivatives nationally",
-   "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-07T13:07:22Z",
-   "summary": "Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product.",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/05/GettyImages-530276368-1024x576.jpg",
-   "id": "0528a8b095f9"
-  },
-  {
-   "title": "COSMOGEN & ASQUAN develops the blush brush for L'Oréal's Lorealistar programme",
-   "url": "https://www.cosmeticsbusiness.com/cosmogen-asquan-develops-the-blush-brush-for",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T12:58:00Z",
-   "summary": "At the request of L'Oréal's digital marketing teams, COSMOGEN & ASQUAN has developed a blush brush branded \"Lorealistar\", the Group's loyalty programme for content creators",
-   "image": "",
-   "id": "338fef5872c4"
-  },
-  {
-   "title": "Maria Galland Paris adopts COSMOGEN & ASQUAN’s dropper tube",
-   "url": "https://www.cosmeticsbusiness.com/maria-galland-paris-adopts-cosmogen-asquan-s-dropper",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T12:47:00Z",
-   "summary": "For the launch of 382 PURE’COMFORT Targeted Pimple Corrector, Maria Galland Paris selected the 19 mm diameter Dropper Tube from COSMOGEN & ASQUAN Group, combined with the Ball Shape applicator designed to support an intuitive and precise…",
-   "image": "",
-   "id": "8ae06178328f"
-  },
-  {
-   "title": "Exclusive: Joonbyrd founder Dr Alexis Granite opens new skin and wellness clinic No. J",
-   "url": "https://www.cosmeticsbusiness.com/joonbyrd-founder-dr-alexis-granite-opens-no-j",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T12:26:00Z",
-   "summary": "No. J, the new clinic from Joonbyrd founder Dr Alexis Granite, has opened in London, UK, offering dermatology, aesthetics and wellness under one roof alongside a retail home from her growing body and fragrance brand",
-   "image": "",
-   "id": "c8562b5a73de"
-  },
-  {
-   "title": "Exclusive: Brazilian sun protection brand Ollie Suncare lands in the UK",
-   "url": "https://www.cosmeticsbusiness.com/brazilian-sun-protection-brand-ollie-suncare-lands-uk",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T12:10:00Z",
-   "summary": "Ollie Suncare, the Brazilian hybrid colour cosmetics and sun care brand, has expanded into the UK market, bringing two of its hero skus from its vegan and cruelly-free SPF-infused range to British consumers",
-   "image": "",
-   "id": "9e7d4c1fd750"
-  },
-  {
-   "title": "Uniproma compares bakuchiol with retinol in four laboratory tests",
-   "url": "https://www.cosmeticsbusiness.com/uniproma-compares-bakuchiol-with-retinol-in-four-laboratory",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T11:58:00Z",
-   "summary": "PromaCare BKL showed 92.35% elastase inhibition compared with 17.12% for retinol in one of four in vitro assays evaluating the oil-soluble skincare ingredient",
-   "image": "",
-   "id": "47bdebfe8425"
-  },
-  {
-   "title": "Cosmetics Business reveals the top 6 ingredient trends of 2027",
-   "url": "https://www.cosmeticsbusiness.com/cosmetics-business-reveals-the-top-6-ingredient-trends",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T11:48:00Z",
-   "summary": "Julia Wray spoke to leading industry experts for their take on the ingredient trends that will shake up the beauty space in 2027",
-   "image": "",
-   "id": "c11359e68fd6"
-  },
-  {
-   "title": "Inside Estée Lauder Companies’ strategy for accelerating luxury fragrance innovation",
-   "url": "https://www.cosmeticsbusiness.com/estee-lauder-companies-strategy-for-accelerating-luxury-fragrance-innovation",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T11:23:00Z",
-   "summary": "Estée Lauder Companies is investing heavily in its end-to-end luxury fragrance journey to deliver more world-class scent innovation. Its L'Atelier innovation hub in Paris is turning the traditional luxury fragrance creation model on its…",
-   "image": "",
-   "id": "9b068aff8005"
-  },
-  {
-   "title": "Ulta Beauty scores NFL partnership as America football league’s first official beauty retailer",
-   "url": "https://www.cosmeticsbusiness.com/ulta-beauty-scores-nfl-partnership-official-beauty-retailer",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T11:22:00Z",
-   "summary": "US beauty retailer Ulta Beauty and National Football League (NFL) will debut their multi-year partnership at Super Bowl LXI in February 2027, creating ‘exciting new ways to connect with fans and bring their passion for football and beauty…",
-   "image": "",
-   "id": "f15e1f741f79"
-  },
-  {
-   "title": "Unilever names Amanda Baldwin Global Beauty & Personal Care Chief Growth & Marketing Officer",
-   "url": "https://www.cosmeticsbusiness.com/unilever-amanda-baldwin-global-beauty-personal-care-chief-growth-marketing-officer",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T10:43:00Z",
-   "summary": "Amanda Baldwin, former CEO of bond-building hair care brand Olaplex, will join Unilever next year as its Global Beauty & Personal Care Chief Growth & Marketing Officer and be based in Hoboken, US",
-   "image": "",
-   "id": "028d19430a4e"
-  },
-  {
-   "title": "The New Darkness: fragrance takes centre stage",
-   "url": "https://www.cosmeticsbusiness.com/the-new-darkness-fragrance-takes-centre-stage",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T10:31:00Z",
-   "summary": "Step into a world where fragrance meets the drama of opera: inspired by its grandeur, emotional intensity and captivating atmosphere, The New Darkness trend explores the beauty of contrasts between shadow and light, elegance and mystery",
-   "image": "",
-   "id": "dddd6e0a87af"
-  },
-  {
-   "title": "We can now hack cells’ secret control panel to fight disease in a whole new way",
-   "url": "https://www.newscientist.com/article/2601219-we-can-now-hack-cells-secret-control-panel-to-fight-disease-in-a-whole-new-way/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-   "source": "New Scientist",
-   "topic": "Biology",
-   "date": "2026-12-07T10:30:00Z",
-   "summary": "We've known that molecules on the surface of our cells reveal their inner states. Now we've finally cracked how to manipulate them in ways that could help treat cancer, Alzheimer's and more",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322779802.jpg",
-   "id": "527f44dd21f4"
-  },
-  {
-   "title": "Accessorising the tube, controlling the dose: a selection of COSMOGEN & ASQUAN GROUP innovations at Luxe Pack Monaco 2026",
-   "url": "https://www.cosmeticsbusiness.com/accessorising-the-tube-controlling-the-dose-a-selection",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-07T10:09:00Z",
-   "summary": "Through this selection, COSMOGEN & ASQUAN GROUP addresses two market expectations: on one side, removable and customisable components that accessorise the tube and are kept beyond the product itself, and on the other, dispensing systems…",
-   "image": "",
-   "id": "9c5ccd789c80"
-  },
-  {
-   "title": "Scientists discover a surprising source of protein we’ve been throwing away",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201200740.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-07T09:47:47Z",
-   "summary": "Common marigold flowers could hold the key to a surprising new source of sustainable plant-based protein. Their remarkable heat resistance, flavor-enhancing potential, and ability to improve food texture could turn discarded flowers into…",
-   "image": "https://www.sciencedaily.com/images/1920/marigold-flowers-blooming.webp",
-   "id": "7bc48b1130bc"
-  },
-  {
-   "title": "A natural antibiotic disarms a deadly fungus without killing it",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-   "source": "ScienceDaily",
-   "topic": "Medicines",
-   "date": "2026-12-07T09:35:53Z",
-   "summary": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly exhausting its glucose…",
-   "image": "https://www.sciencedaily.com/images/1920/candida-albicans-fungus-pathogen.webp",
-   "id": "2eb82b198612"
-  },
-  {
-   "title": "Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles",
-   "url": "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-07T09:30:00Z",
-   "summary": "“The federal government abdicated its responsibility” on measles, six governors write.",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26202749960158-1024x576.jpg",
-   "id": "2c5979d16e95"
-  },
-  {
-   "title": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
-   "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-07T09:30:00Z",
-   "summary": "“At wholesale prices, a full year of diapers for a single child runs at about $800,” writes Arsella Burton.",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2212452237-1024x576.jpg",
-   "id": "a2a3dfb6acfb"
-  },
-  {
-   "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
-   "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Hospitals and care",
-   "date": "2026-12-07T09:30:00Z",
-   "summary": "“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier.",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1527600129-1024x576.jpeg",
-   "id": "4253f12eb21a"
-  },
-  {
-   "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-   "source": "ScienceDaily",
-   "topic": "Medicines",
-   "date": "2026-12-07T09:20:21Z",
-   "summary": "A pioneering mRNA vaccine reduced the size of neuroblastoma tumors by 70% and delayed their development in preclinical experiments. The innovative technology could open the door to more effective and personalized treatments for some of the…",
-   "image": "https://www.sciencedaily.com/images/1920/cancer-vaccine-fight.webp",
-   "id": "24ae0f5027f7"
-  },
-  {
-   "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
-   "source": "ScienceDaily",
-   "topic": "Hospitals and care",
-   "date": "2026-12-07T08:48:28Z",
-   "summary": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to achieve perfectly stable blood sugar could…",
-   "image": "https://www.sciencedaily.com/images/1920/woman-hands-checking-diabetes-and-hyperglycemia-blood-sugar.webp",
-   "id": "44d7ef1f3fb4"
-  },
-  {
-   "title": "Keto diets may trigger weight loss for all the wrong reasons",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-07T04:49:30Z",
-   "summary": "The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics. Researchers discovered that an extremely low-protein keto diet triggered liver stress and inflammation in genetically susceptible…",
-   "image": "https://www.sciencedaily.com/images/1920/fit-woman-checking-her-flat-belly.webp",
-   "id": "c6418e50c6e6"
-  },
-  {
-   "title": "Diabetes drug reveals a surprising way to protect against heart attacks and strokes",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201010143.htm",
-   "source": "ScienceDaily",
-   "topic": "Medicines",
-   "date": "2026-12-07T04:10:33Z",
-   "summary": "An FDA-approved diabetes drug may have a remarkable ability to protect against heart attacks and strokes. Scientists discovered that sotagliflozin suppresses excessive platelet activation, reducing blood clot formation by approximately 60%…",
-   "image": "https://www.sciencedaily.com/images/1920/prescription-drug-bottle-white-pills.webp",
-   "id": "5dff51b2567a"
-  },
-  {
-   "title": "The National Clinical Research Program: a new chapter for clinical research in Brazil",
-   "url": "https://www.nature.com/articles/s41591-026-04788-7",
-   "source": "Nature Medicine",
-   "topic": "Medicines",
-   "date": "2026-12-07T00:00:00Z",
-   "summary": "Nature Medicine, Published online: 07 December 2026; doi:10.1038/s41591-026-04788-7 The National Clinical Research Program: a new chapter for clinical research in Brazil",
-   "image": "",
-   "id": "566e2b3cabd9"
-  },
-  {
-   "title": "Acute infections and long-term conditions",
-   "url": "https://www.nature.com/articles/s41591-026-04779-8",
-   "source": "Nature Medicine",
-   "topic": "Medicines",
-   "date": "2026-12-07T00:00:00Z",
-   "summary": "Nature Medicine, Published online: 07 December 2026; doi:10.1038/s41591-026-04779-8 Drawing on common mechanisms underlying the relationship between acute infections and long-term health conditions, this Perspective highlights the need for…",
-   "image": "",
-   "id": "cc9747d5b41e"
-  },
-  {
-   "title": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial",
-   "url": "https://www.nature.com/articles/s41591-026-04763-2",
+   "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+   "url": "https://www.nature.com/articles/s41591-026-04802-y",
    "source": "Nature Medicine",
    "topic": "Biology",
-   "date": "2026-12-07T00:00:00Z",
-   "summary": "Nature Medicine, Published online: 07 December 2026; doi:10.1038/s41591-026-04763-2 Adeno-associated virus gene therapy targeting the ear inner hair cells showed no dose-limiting toxicities and led to hearing improvements in eight…",
-   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04763-2/MediaObjects/41591_2026_4763_Fig1_HTML.png",
-   "id": "e5c81ba8790c"
+   "date": "2026-12-15T00:00:00Z",
+   "summary": "Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved…",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04802-y/MediaObjects/41591_2026_4802_Fig1_HTML.png",
+   "id": "b65654ba2d88"
   },
   {
-   "title": "Generational gains in cognitive capacity and dementia incidence",
-   "url": "https://www.nature.com/articles/s43587-026-01306-9",
-   "source": "Nature Aging",
-   "topic": "Longevity",
-   "date": "2026-12-07T00:00:00Z",
-   "summary": "Nature Aging, Published online: 07 December 2026; doi:10.1038/s43587-026-01306-9 Generational gains in cognitive capacity and dementia incidence",
-   "image": "",
-   "id": "19d1041b8dd8"
-  },
-  {
-   "title": "Author Correction: Modulating IL-11-dependent matrix stiffness to delay ovarian aging",
-   "url": "https://www.nature.com/articles/s43587-026-01309-6",
-   "source": "Nature Aging",
-   "topic": "Longevity",
-   "date": "2026-12-07T00:00:00Z",
-   "summary": "Nature Aging, Published online: 07 December 2026; doi:10.1038/s43587-026-01309-6 Author Correction: Modulating IL-11-dependent matrix stiffness to delay ovarian aging",
-   "image": "",
-   "id": "83165a6401a8"
-  },
-  {
-   "title": "Cerebrospinal fluid and plasma proteomics identify molecular signatures of memory resilience trajectory in Alzheimer’s disease",
-   "url": "https://www.nature.com/articles/s43587-026-01267-z",
-   "source": "Nature Aging",
-   "topic": "Longevity",
-   "date": "2026-12-07T00:00:00Z",
-   "summary": "Nature Aging, Published online: 07 December 2026; doi:10.1038/s43587-026-01267-z Wang et al. combined longitudinal memory trajectories with cerebrospinal fluid and blood proteomics across five cohorts and three platforms, identifying 15…",
-   "image": "",
-   "id": "f44a7540a26d"
-  },
-  {
-   "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
-   "url": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-06T22:20:01Z",
-   "summary": "A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding colonies. The…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/what-22-years-of-eleph-5.jpg",
-   "id": "f2adb76ff77f"
-  },
-  {
-   "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
-   "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-06T18:46:57Z",
-   "summary": "Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday.",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26319787629747-1024x576.jpg",
-   "id": "cbc54fe6daf7"
-  },
-  {
-   "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
-   "url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-06T18:39:07Z",
-   "summary": "Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\"",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26339548077858-1024x576.jpg",
-   "id": "6df35e0c1b6c"
-  },
-  {
-   "title": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
-   "source": "ScienceDaily",
-   "topic": "Medicines",
-   "date": "2026-12-06T18:04:33Z",
-   "summary": "An experimental drug has shown remarkable early potential against hard-to-treat pancreatic and lung cancers by targeting mutations once considered nearly impossible to treat. The drug shrank tumors in a substantial proportion of previously…",
-   "image": "",
-   "id": "e83551748f6d"
-  },
-  {
-   "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
-   "source": "ScienceDaily",
-   "topic": "Hospitals and care",
-   "date": "2026-12-06T17:27:17Z",
-   "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term…",
-   "image": "",
-   "id": "bbdc11004d02"
-  },
-  {
-   "title": "Scientists discover a hidden way to control blood sugar without insulin",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075007.htm",
-   "source": "ScienceDaily",
-   "topic": "Hospitals and care",
-   "date": "2026-12-06T16:54:56Z",
-   "summary": "Researchers have uncovered a previously unknown pathway that allows muscles to absorb glucose from the bloodstream without insulin, shedding new light on a decades-old mystery. The discovery is particularly promising because skeletal…",
-   "image": "",
-   "id": "f2f130cb3902"
-  },
-  {
-   "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
-   "url": "https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-06T15:00:01Z",
-   "summary": "Giraffes are among Africa's most recognizable animals, with their extraordinary height, long necks and distinctive appearance. But surprisingly little is known about the diseases, injuries and developmental abnormalities that can affect…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/large-head-bones-on-di.jpg",
-   "id": "a81f0da0275f"
-  },
-  {
-   "title": "One in five cancers may share the same hidden weakness",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-06T12:31:54Z",
-   "summary": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that…",
-   "image": "",
-   "id": "6c8d8f380d5e"
-  },
-  {
-   "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-06T04:19:35Z",
-   "summary": "A short workout may be just as effective as a 90-minute nap at protecting memory after a sleepless night. Researchers found that both strategies improved memory performance by about 22%, despite working in remarkably different ways in the…",
-   "image": "",
-   "id": "eff467f01cb9"
-  },
-  {
-   "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-   "source": "ScienceDaily",
-   "topic": "Hospitals and care",
-   "date": "2026-12-05T23:50:41Z",
-   "summary": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these…",
-   "image": "",
-   "id": "ed2d73e737cc"
-  },
-  {
-   "title": "Scientists discover a hidden world of microbial activity on your skin",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
-   "source": "ScienceDaily",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-05T23:42:20Z",
-   "summary": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The breakthrough could…",
-   "image": "",
-   "id": "db6630f1deb5"
-  },
-  {
-   "title": "Cinquième Sens champions scent culture as it marks 50 years",
-   "url": "https://www.premiumbeautynews.com/en/cinquieme-sens-champions-scent,28649",
-   "source": "Premium Beauty News",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-05T18:05:00Z",
-   "summary": "On the occasion of its 50th anniversary, Cinquième Sens is reaffirming its ambition to become a leading voice in scent education, while establishing olfaction as an integral part of our daily lives and contemporary culture. Building on its…",
-   "image": "",
-   "id": "8fd12522e0c8"
-  },
-  {
-   "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
-   "source": "ScienceDaily",
-   "topic": "Medicines",
-   "date": "2026-12-05T17:50:11Z",
-   "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed…",
-   "image": "",
-   "id": "37f4fb655184"
-  },
-  {
-   "title": "Unilever names Yuen Tan to lead North America and oversee beauty business",
-   "url": "https://www.premiumbeautynews.com/en/unilever-names-yuen-tan-to-lead,28646",
-   "source": "Premium Beauty News",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-05T11:33:00Z",
-   "summary": "Unilever has appointed Wern-Yuen Tan as President, North America from 1 January 2027. He will join the Unilever Leadership Executive, with end-to-end accountability for performance across all of Unilever's categories in North America. The…",
-   "image": "",
-   "id": "ebe101c17f2a"
-  },
-  {
-   "title": "Ulta Beauty raises full-year guidance after strong third quarter",
-   "url": "https://www.premiumbeautynews.com/en/ulta-beauty-raises-full-year,28644",
-   "source": "Premium Beauty News",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-04T22:47:00Z",
-   "summary": "Ulta Beauty raised its full-year financial guidance following a performance that exceeded expectations. The US beauty retailer reported a 7.8% increase in net sales to USD 3.08 billion for the third quarter of fiscal 2026, supported by…",
-   "image": "",
-   "id": "ef9ea01477f6"
-  },
-  {
-   "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
-   "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Hospitals and care",
-   "date": "2026-12-04T19:34:27Z",
-   "summary": "Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked.",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_334785042-1024x576.jpeg",
-   "id": "0c8962c2da36"
-  },
-  {
-   "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-   "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-04T18:59:07Z",
-   "summary": "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26335007677300-1024x576.jpg",
-   "id": "a489a57c37bd"
-  },
-  {
-   "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-   "source": "ScienceDaily",
-   "topic": "Longevity",
-   "date": "2026-12-04T18:28:02Z",
-   "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction…",
-   "image": "",
-   "id": "7ac549db0765"
-  },
-  {
-   "title": "Scientists discover fish from the 1800s still swimming in an American river",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-   "source": "ScienceDaily",
-   "topic": "Longevity",
-   "date": "2026-12-04T17:53:21Z",
-   "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the…",
-   "image": "",
-   "id": "6321bf4050c2"
-  },
-  {
-   "title": "Anjac acquires pharmaceutical and nutraceutical lozenges production capacity",
-   "url": "https://www.premiumbeautynews.com/en/anjac-acquires-pharmaceutical-and,28643",
-   "source": "Premium Beauty News",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-04T17:41:56Z",
-   "summary": "Anjac Health & Beauty is strengthening its healthcare and pharmaceutical business with the acquisition of the Aignan site in the Gers region of France, previously operated by Laboratoires Pierre Fabre. The deal includes the creation of…",
-   "image": "",
-   "id": "b17b6d5229ff"
-  },
-  {
-   "title": "Anjac se dote de capacités de production de pastilles pharma et nutraceutiques",
-   "url": "https://www.premiumbeautynews.com/fr/anjac-se-dote-de-capacites-de,28642",
-   "source": "Premium Beauty News",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-04T17:38:59Z",
-   "summary": "Le groupe Anjac Health & Beauty renforce son activité santé-pharma avec l'acquisition du site d'Aignan, dans le Gers, jusqu'ici exploité par les Laboratoires Pierre Fabre. L'opération s'accompagne de la création d'Aignan Pharma, nouvelle…",
-   "image": "",
-   "id": "d932ef0d4a7f"
-  },
-  {
-   "title": "Gearing up for the first FDA-approved psychedelics",
-   "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-04T14:25:39Z",
-   "summary": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?",
-   "image": "https://www.statnews.com/wp-content/uploads/2024/07/ROL_Rectangle-1024x576.jpg",
-   "id": "70b1f93cebac"
-  },
-  {
-   "title": "Protecting firefighters: Yale program brings free skin cancer screenings to the front lines",
-   "url": "https://www.healio.com/news/dermatology/20261204/protecting-firefighters-yale-program-brings-free-skin-cancer-screenings-to-the-front-lines",
-   "source": "Healio Dermatology",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-04T14:16:36Z",
-   "summary": "Firefighters face an elevated risk for skin cancer due to the occupational hazards they regularly encounter, but regular screenings combined with education can help reduce their health risks. In September, Yale Dermatology residents, led…",
-   "image": "https://www.healio.com/~/media/slack-news/dermatology/misc/infographics/2026/12_december/derm1226yale_graphic01.jpg?w=300",
-   "id": "aad05425ab9c"
-  },
-  {
-   "title": "New NIH proposal would get research in public much earlier",
-   "url": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-04T13:16:31Z",
-   "summary": "NIH chief Jay Bhattacharya announced that the agency would propose a policy requiring all grant recipients to post their findings online in free pre-print servers:",
-   "image": "https://www.statnews.com/wp-content/uploads/2025/03/AdobeStock_419260772_Editorial_Use_Only-1024x576.jpeg",
-   "id": "0789f60f575a"
-  },
-  {
-   "title": "Non-drug approaches to preventing dementia now demonstrably effective",
-   "url": "https://www.newscientist.com/article/2596579-non-drug-approaches-to-preventing-dementia-now-demonstrably-effective/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-   "source": "New Scientist",
-   "topic": "Longevity",
-   "date": "2026-12-04T10:00:00Z",
-   "summary": "We are still struggling to treat dementia with drugs, but this year brought promising news about strategies for delaying the onset and development of the condition",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318625091_fa9065.jpg",
-   "id": "542b91bbd32a"
-  },
-  {
-   "title": "Here’s how AI is hijacking the drug industry from the inside",
-   "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-   "source": "MIT Technology Review",
-   "topic": "Medicines",
-   "date": "2026-12-04T10:00:00Z",
-   "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest…",
-   "image": "",
-   "id": "81df4b47cf7a"
-  },
-  {
-   "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-   "source": "ScienceDaily",
-   "topic": "Longevity",
-   "date": "2026-12-04T07:36:17Z",
-   "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened…",
-   "image": "",
-   "id": "81bc99e15c77"
-  },
-  {
-   "title": "Don’t leave public health leaders isolated and exposed",
-   "url": "https://www.nature.com/articles/s41591-026-04778-9",
+   "title": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial",
+   "url": "https://www.nature.com/articles/s41591-026-04801-z",
    "source": "Nature Medicine",
-   "topic": "Medicines",
-   "date": "2026-12-04T00:00:00Z",
-   "summary": "Nature Medicine, Published online: 04 December 2026; doi:10.1038/s41591-026-04778-9 Health officials need support when political decisions conflict with scientific advice.",
-   "image": "",
-   "id": "d12dc2060ff6"
+   "topic": "Biology",
+   "date": "2026-12-15T00:00:00Z",
+   "summary": "Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04801-z The final analysis of the phase 3 CLIMB THAL-111 trial with up to 7.4 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel…",
+   "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04801-z/MediaObjects/41591_2026_4801_Fig1_HTML.png",
+   "id": "eb0dc8d17d55"
   },
   {
-   "title": "Post-CAR T enterocolitis and the risks of living drugs",
-   "url": "https://www.nature.com/articles/s41591-026-04769-w",
-   "source": "Nature Medicine",
-   "topic": "Medicines",
-   "date": "2026-12-04T00:00:00Z",
-   "summary": "Nature Medicine, Published online: 04 December 2026; doi:10.1038/s41591-026-04769-w Enterocolitis following treatment with ciltacabtagene autoleucel highlights the potential risks of persistent CAR T cells, in which tissue inflammation and…",
-   "image": "",
-   "id": "b175ac31fa80"
-  },
-  {
-   "title": "Physical exercise promotes memory improvements via extracellular vesicles containing FNDC5/irisin in Alzheimer’s disease models",
-   "url": "https://www.nature.com/articles/s43587-026-01261-5",
-   "source": "Nature Aging",
-   "topic": "Longevity",
-   "date": "2026-12-04T00:00:00Z",
-   "summary": "Nature Aging, Published online: 04 December 2026; doi:10.1038/s43587-026-01261-5 Rody et al. show that exercise-stimulated extracellular vesicles carry FNDC5/irisin and rescue memory deficits in mouse models of Alzheimer’s disease. This…",
-   "image": "",
-   "id": "5147c2c8edd3"
-  },
-  {
-   "title": "USPSTF meeting draws concern over conduct, political interference",
-   "url": "https://www.healio.com/news/primary-care/20261203/uspstf-meeting-draws-concern-over-conduct-political-interference",
-   "source": "Healio Dermatology",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-03T21:12:23Z",
-   "summary": "The U.S. Preventive Services Task Force recently met for the first time since March 2025, discussing long-awaited guidance amid concerns of conflicting interests and departures from standard operations. The meeting was the first for eight…",
-   "image": "https://www.healio.com/~/media/slack-news/fm_im/misc/infographics/2026/11_november/pc1226uspstf_graphic_01_web.jpg?w=300",
-   "id": "39de3de86df3"
-  },
-  {
-   "title": "New professional guidelines offer better ways to treat chronic hives",
-   "url": "https://medicalxpress.com/news/2026-12-professional-guidelines-ways-chronic-hives.html",
+   "title": "Ice pops after anesthesia not linked to faster recovery",
+   "url": "https://medicalxpress.com/news/2026-12-ice-anesthesia-linked-faster-recovery.html",
    "source": "Medical Xpress",
-   "topic": "Medicines",
-   "date": "2026-12-03T20:20:06Z",
-   "summary": "Two leading allergist groups have new advice on how to treat chronic hives. The new guidelines explain which treatments work best, which ones may do more harm than good and what to do when regular medication is not enough.",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-professional-guide.jpg",
-   "id": "6dc0d494885a"
+   "topic": "Hospitals and care",
+   "date": "2026-12-14T23:30:07Z",
+   "summary": "Although ice pops are widely enjoyed, offering them to patients recovering from anesthesia after surgery does not seem to shorten recovery time or alter pain levels but may reduce the need for antinausea drugs, finds a clinical trial in…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2024/ice-pop.jpg",
+   "id": "ce264e8c4df9"
   },
   {
-   "title": "Derm Diaries: Balancing medicine, motherhood and everything in between",
-   "url": "https://www.healio.com/news/dermatology/20261203/derm-diaries-balancing-medicine-motherhood-and-everything-in-between",
+   "title": "Peptides, beef tallow, parasite cleanses and full-body MRIs: Exploring this year's outlandish health trends",
+   "url": "https://medicalxpress.com/news/2026-12-peptides-beef-tallow-parasite-cleanses.html",
+   "source": "Medical Xpress",
+   "topic": "Hospitals and care",
+   "date": "2026-12-14T23:30:04Z",
+   "summary": "Humans have always had an appetite for a wellness trend—the global wellness economy is worth an estimated $2.7 trillion and is growing 5%–10% annually. But as science evolves, modern fads are becoming more sophisticated, making it even…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/beef-tallow.jpg",
+   "id": "84ffa37ef3c3"
+  },
+  {
+   "title": "Vocalists, not drummers, face highest risk of death in heavy metal bands",
+   "url": "https://medicalxpress.com/news/2026-12-vocalists-drummers-highest-death-heavy.html",
+   "source": "Medical Xpress",
+   "topic": "Hospitals and care",
+   "date": "2026-12-14T23:30:02Z",
+   "summary": "Vocalists, rather than drummers, appear to have the highest death rates among heavy metal band members, particularly male vocalists, reveals a study in the Christmas issue of The BMJ.",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2024/microphone-on-stage.jpg",
+   "id": "45619be517c7"
+  },
+  {
+   "title": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
+   "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Biology",
+   "date": "2026-12-14T22:32:01Z",
+   "summary": "Simultaneous outbreaks of seasonal and H5N1 bird flus in the Pacific Northwest heighten the risk of a reassortment event, experts warned.",
+   "image": "https://www.statnews.com/wp-content/uploads/2024/05/53612950870_1c46c0d9c7_o-1024x576.jpg",
+   "id": "def5683d1fb5"
+  },
+  {
+   "title": "Reordered reactions help explain how a light-driven protein pumps protons in reverse",
+   "url": "https://phys.org/news/2026-12-reordered-reactions-driven-protein-protons.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-14T21:40:01Z",
+   "summary": "How can just three amino acid substitutions make a protein work in the opposite direction? Researchers from the University of Osaka, the University of Tokyo and RIKEN have uncovered a change in the sequence of molecular reactions that…",
+   "image": "https://scx2.b-cdn.net/gfx/news/2026/reordered-reactions-he.jpg",
+   "id": "410b7a23704a"
+  },
+  {
+   "title": "Engineered protein repairs skin and muscle and suppresses inflammation at the same time in mouse study",
+   "url": "https://medicalxpress.com/news/2026-12-protein-skin-muscle-suppresses-inflammation.html",
+   "source": "Medical Xpress",
+   "topic": "Biology",
+   "date": "2026-12-14T21:00:02Z",
+   "summary": "Researchers at the Australian Regenerative Medicine Institute (ARMI) at Monash University have engineered a protein that closes skin wounds and rebuilds lost muscle while reducing the inflammation that can obstruct healing. The findings…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/engineered-protein-rep.jpg",
+   "id": "a73769363658"
+  },
+  {
+   "title": "TAI-seq reveals factors shaping peripheral T-cell clonal selection during infection",
+   "url": "https://phys.org/news/2026-12-tai-seq-reveals-factors-peripheral.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-14T20:00:06Z",
+   "summary": "Researchers led by Professors Yang Pengyuan and Lou Jizhong from the Institute of Biophysics of the Chinese Academy of Sciences have developed a new method for simultaneous detection of T cell immune recognition and epigenetic regulatory…",
+   "image": "https://scx2.b-cdn.net/gfx/news/2026/tai-seq-reveals-factor.jpg",
+   "id": "626252a5a9a0"
+  },
+  {
+   "title": "Ohio reports first measles death in decades, in Wayne County",
+   "url": "https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-14T17:35:19Z",
+   "summary": "Ohio has reported its first measles-associated death in decades, involving an unvaccinated 17-year-old from a county south of Cleveland.",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26096555301230-1024x576.jpg",
+   "id": "07108daf1f39"
+  },
+  {
+   "title": "‘Don’t wait for the rash’ when treating suspected rickettsial diseases",
+   "url": "https://www.healio.com/news/pediatrics/20261214/dont-wait-for-the-rash-when-treating-suspected-rickettsial-diseases",
    "source": "Healio Dermatology",
    "topic": "Medicines",
-   "date": "2026-12-03T15:07:54Z",
-   "summary": "Editor’s note: Derm Diaries is a series that goes beyond clinical expertise and highlights firsthand experiences that impact everyday practice. Through first-person columns and video interviews led by Healio Dermatology Chief Medical…",
-   "image": "https://www.healio.com/~/media/slack-news/dermatology/misc/infographics/2026/12_december/derm1226dermdiaries_garshick_og.jpg?w=300",
-   "id": "ab992c0d1775"
+   "date": "2026-12-14T17:22:00Z",
+   "summary": "NEW YORK — Rickettsial diseases have a lot of overlapping features and can be difficult to distinguish, but physicians should initiate treatment as soon as they suspect one, regardless of the species, according to an expert. In a…",
+   "image": "https://www.healio.com/~/media/slack-news/stock-images/infectious-disease/r/rocky-mountain-wood-tick.jpg",
+   "id": "472011a1dede"
   },
   {
-   "title": "Early flu surge sees record cases as NHS urges people to get vaccinated",
-   "url": "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/",
+   "title": "FDA approves Anzupgo for teens with chronic hand eczema",
+   "url": "https://www.healio.com/news/dermatology/20261214/fda-approves-anzupgo-for-teens-with-chronic-hand-eczema",
+   "source": "Healio Dermatology",
+   "topic": "Medicines",
+   "date": "2026-12-14T17:08:45Z",
+   "summary": "The FDA approved an expanded indication for delgocitinib cream for the treatment of adolescents aged 12 to 17 years with moderate to severe chronic hand eczema, according to a press release from Leo Pharma. Delgocitinib (Anzupgo) is a…",
+   "image": "https://www.healio.com/~/media/slack-news/generic-infographics/2023/generic-fda-news.jpg",
+   "id": "27e89f8fc322"
+  },
+  {
+   "title": "Plant cells immunize each other with mobile fragments of viral RNA",
+   "url": "https://phys.org/news/2026-12-cells-immunize-mobile-fragments-viral.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-14T17:00:01Z",
+   "summary": "Researchers at ETH Zurich have unraveled how virus-infected plant cells warn their neighbors: tiny fragments of the viral genome travel from cell to cell, immunizing them against the intruder. Surprisingly, it is not only the plant that…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/plant-cells-immunise-e.jpg",
+   "id": "b6b59865e7e1"
+  },
+  {
+   "title": "A bird in the hand: GPS technology helps determine cause of raptor deaths",
+   "url": "https://phys.org/news/2026-12-bird-gps-technology-raptor-deaths.html",
+   "source": "Phys.org",
+   "topic": "Hospitals and care",
+   "date": "2026-12-14T16:40:10Z",
+   "summary": "Causes of death for wildlife can be difficult to determine. New technologies have made these puzzles easier to solve, but there is still work to be done. A recently published conservation letter in the Journal of Raptor Research, titled…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/a-bird-in-the-hand-the.jpg",
+   "id": "2d3295a2811b"
+  },
+  {
+   "title": "Iron deficiency affects nearly half of women of reproductive age in the US",
+   "url": "https://www.newscientist.com/article/2604460-iron-deficiency-affects-nearly-half-of-women-of-reproductive-age-in-the-us/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Hospitals and care",
+   "date": "2026-12-14T16:05:00Z",
+   "summary": "Updated guidelines have changed the threshold for diagnosing iron deficiency, which means almost half of girls and women aged 12 to 49 in the US now qualify",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324216941_82bbd1.jpg",
+   "id": "44a0434a2c9d"
+  },
+  {
+   "title": "COSMOGEN & ASQUAN: one group online",
+   "url": "https://www.cosmeticsbusiness.com/cosmogen-asquan-one-group-online",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-14T15:44:00Z",
+   "summary": "Less than seven months after the two companies joined forces, the integration of their resources takes shape with the new website, now the group's single point of entry",
+   "image": "",
+   "id": "9bc04a5a6862"
+  },
+  {
+   "title": "Can injected mitochondria really help heal damaged cells?",
+   "url": "https://phys.org/news/2026-12-mitochondria-cells.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-14T15:40:09Z",
+   "summary": "Mitochondria have earned the moniker \"powerhouses of the cell,\" but their duties go beyond producing the energy currency called ATP. They keep the cell's chemical balance in check and even determine whether a cell lives or dies. Scientists…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/new-review-asks-can-in.jpg",
+   "id": "84570012af47"
+  },
+  {
+   "title": "Has bird flu fizzled out in Australia? No—but the virus hasn't yet spread as we expected",
+   "url": "https://phys.org/news/2026-12-bird-flu-fizzled-australia-virus.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-14T15:40:01Z",
+   "summary": "In June, a dying brown skua landed on a Western Australian beach. Testing on the large migratory seabird confirmed the presence of highly pathogenic H5N1 bird flu.",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/brown-skua.jpg",
+   "id": "b2b429ccd47f"
+  },
+  {
+   "title": "FDA rejects Quimilza for generalized pustular psoriasis, citing manufacturing issues",
+   "url": "https://www.healio.com/news/dermatology/20261214/fda-rejects-quimilza-for-generalized-pustular-psoriasis-citing-manufacturing-issues",
+   "source": "Healio Dermatology",
+   "topic": "Medicines",
+   "date": "2026-12-14T15:34:27Z",
+   "summary": "The FDA declined to approve a biologics license application for imsidolimab, an investigational monoclonal antibody for the treatment of generalized pustular psoriasis, citing two production-related concerns, according to a press release.…",
+   "image": "https://www.healio.com/~/media/slack-news/generic-infographics/2023/generic-fda-news.jpg",
+   "id": "ad6326420830"
+  },
+  {
+   "title": "Why Christmas vegetables need new genes",
+   "url": "https://phys.org/news/2026-12-christmas-vegetables-genes.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-14T15:20:09Z",
+   "summary": "British farmers have been providing vegetables for our Christmas dinners for centuries—but the extremely hot summer of 2026 showed what challenges they face in doing so in the future.",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/christmas-vegetables.jpg",
+   "id": "9938c447c0f1"
+  },
+  {
+   "title": "Making faces: How vitamin A signaling guides facial development",
+   "url": "https://phys.org/news/2026-12-vitamin-facial.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-14T15:20:05Z",
+   "summary": "Building a face requires more than producing the right cells. During early development, those cells also need to know where they belong and what they should become. How they maintain these different identities has remained a mystery.…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/making-faces-how-vitam-1.jpg",
+   "id": "ce8683e45990"
+  },
+  {
+   "title": "Fermented pineapple waste helps diseased tomato leaves use sunlight as efficiently as healthy ones",
+   "url": "https://phys.org/news/2026-12-fermented-pineapple-diseased-tomato-sunlight.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-14T14:40:03Z",
+   "summary": "Crop diseases cause annual losses of approximately 20% to 40% in yields globally, with conventional agriculture relying primarily on synthetic fungicides for control. A joint research team led by the Division of Science at Lingnan…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lingnan-university-joi-2.jpg",
+   "id": "880ac7294163"
+  },
+  {
+   "title": "Ancient virus-fighting system reveals a surprising connection between bacteria and humans",
+   "url": "https://phys.org/news/2026-12-ancient-virus-reveals-bacteria-humans.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-14T14:20:05Z",
+   "summary": "For billions of years, bacteria and the viruses that infect them have been running an evolutionary arms race. Viruses can land on the surface of a bacterial cell, inject their genome and turn the cell into a virus-making factory. At the…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-virus-fighting.jpg",
+   "id": "f088478c432f"
+  },
+  {
+   "title": "How milliseconds become decades: New model explains epigenetic aging",
+   "url": "https://phys.org/news/2026-12-milliseconds-decades-epigenetic-aging.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-14T14:00:07Z",
+   "summary": "Aging is a complex process that happens on very different timescales. Chemical changes in DNA, known as DNA methylation, play an important role. This methylation alters DNA through enzyme binding on a millisecond timescale.",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-milliseconds-becom.jpg",
+   "id": "2d20cdb6594a"
+  },
+  {
+   "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+   "source": "ScienceDaily",
+   "topic": "Medicines",
+   "date": "2026-12-14T13:19:35Z",
+   "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly…",
+   "image": "",
+   "id": "345c6238cbdd"
+  },
+  {
+   "title": "The secret to deeper, more restorative sleep may begin long before bedtime",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+   "source": "ScienceDaily",
+   "topic": "Hospitals and care",
+   "date": "2026-12-14T13:10:00Z",
+   "summary": "Getting more bright light during the day could be a surprisingly simple way to improve sleep at night. Researchers found that people with brighter daytime light exposure tended to fall asleep earlier, while those with more consistent light…",
+   "image": "",
+   "id": "2162c7f767c6"
+  },
+  {
+   "title": "What does it mean to be ‘cured’ of a cancer?",
+   "url": "https://www.statnews.com/2026/12/14/health-news-how-to-decide-if-a-cancer-is-cured/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Biology",
+   "date": "2026-12-14T12:49:25Z",
+   "summary": "One thing you don’t hear often in cancer is the word “cure,” Angus Chen writes. But at this year's #ASH2026, both sickle cell disease and hematological malignancies had profound medical…",
+   "image": "https://www.statnews.com/wp-content/uploads/2021/12/AdobeStock_251916243-1024x576.jpeg",
+   "id": "b0052535ec37"
+  },
+  {
+   "title": "Year in review 2026: Beauty’s top stories included AI dominance, billion-dollar deals and longevity’s evolution",
+   "url": "https://www.cosmeticsbusiness.com/year-in-review-2026-beauty-top-stories",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-14T12:40:00Z",
+   "summary": "From artificial intelligence reshaping the industry to blockbuster M&A deals redefining brand portfolios (and the breakdown of the potential Puig x Estée Lauder Companies merger), 2026 has been a year of major change. Cosmetics Business…",
+   "image": "",
+   "id": "8a4d443d1728"
+  },
+  {
+   "title": "7 of 2026’s best beauty book launches: from Dr Sam Bunting to Caroline Hirons",
+   "url": "https://www.cosmeticsbusiness.com/7-of-2026s-best-beauty-book-launches",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-14T12:28:00Z",
+   "summary": "From skin care guides and insights into the world of fragrance, to wellness rituals and retail insights, discover 2026’s best beauty book launches from Caroline Hirons, Dr Sam Bunting, Lush’s Mark Constantine and more",
+   "image": "",
+   "id": "2d1c1df0d7f0"
+  },
+  {
+   "title": "SuanNutra acquires portfolio of specialty natural ingredients businesses from IFF",
+   "url": "https://www.cosmeticsbusiness.com/suannutra-acquires-portfolio-of-specialty-natural-ingredients-businesses",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-14T11:54:00Z",
+   "summary": "The acquisition of a portfolio of IFF’s specialty natural ingredients businesses sees SuanNutra transform from a nutraceutical ingredients specialist into a diversified natural ingredients group",
+   "image": "",
+   "id": "dc83d391be60"
+  },
+  {
+   "title": "Westman Atelier names Sandrine Faye General Manager EMEA to build ‘sustainable growth’",
+   "url": "https://www.cosmeticsbusiness.com/westman-atelier-names-sandrine-faye-general-manager-emea",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-14T11:25:00Z",
+   "summary": "Faye, who previously served as General Manager EME for Selena Gomez’s brand Rare Beauty, will lead Westman Atelier’s luxury make-up business across Europe, the Middle East and Africa",
+   "image": "",
+   "id": "4b2f3efc4081"
+  },
+  {
+   "title": "FDA issues update to sun bed regulations for first time in 41 years",
+   "url": "https://www.cosmeticsbusiness.com/fda-issues-update-to-sun-bed-regulations-for",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-14T11:09:00Z",
+   "summary": "Warnings about the danger of ultraviolet (UV) light exposure, including skin cancer and premature ageing, will need to be displayed on sun beds under new rules announced by the US Food and Drug Administration (FDA)",
+   "image": "",
+   "id": "a3ac823036fa"
+  },
+  {
+   "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+   "source": "ScienceDaily",
+   "topic": "Biology",
+   "date": "2026-12-14T10:57:00Z",
+   "summary": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans…",
+   "image": "",
+   "id": "c0cddf7e692b"
+  },
+  {
+   "title": "From YSL to Lancôme: inside L’Oréal’s shift to reusable pop-ups and brand activations",
+   "url": "https://www.cosmeticsbusiness.com/ysl-lanc%C3%B4me-inside-loreal-shift-reusable-pop-ups",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-14T10:49:00Z",
+   "summary": "Pop-ups have surged in 2026, but questions about waste remain. Philippe Van Ameyde, MD of Tecna Display, explains how L’Oréal has opted for reusable modular solutions",
+   "image": "",
+   "id": "c1e5777da0b0"
+  },
+  {
+   "title": "5 things Stanford scientists say you’re getting wrong about protein",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+   "source": "ScienceDaily",
+   "topic": "Biology",
+   "date": "2026-12-14T10:31:34Z",
+   "summary": "From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels. But Stanford Medicine experts say the science may not justify the hype, especially since most Americans already…",
+   "image": "",
+   "id": "56d1cd88a2d1"
+  },
+  {
+   "title": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+   "url": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-14T09:30:00Z",
+   "summary": "“Let’s start arguing less about vaccines, and start innovating more for the benefit of human health,” writes Invivyd’s Marc Elia.",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/20116-1024x576.jpg",
+   "id": "36ce4304b426"
+  },
+  {
+   "title": "A teen’s heart stopped after years of drinking Monster. The company fought the family’s lawsuit with studies it sponsored",
+   "url": "https://www.statnews.com/2026/12/14/monster-energy-drink-injury-lawsuit-funded-studies/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-14T09:30:00Z",
+   "summary": "In an injury trial, the maker of Monster energy drinks used studies, funded through a shell company, that found its drinks do not endanger the heart.",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/260412-Energy-Drinks-07-JJ-1024x576.jpg",
+   "id": "e4b98c9ca734"
+  },
+  {
+   "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+   "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Hospitals and care",
+   "date": "2026-12-14T09:30:00Z",
+   "summary": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg",
+   "id": "9a2002e359a9"
+  },
+  {
+   "title": "Pomegranate compound boosts heart function by up to 80% in early tests",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
+   "source": "ScienceDaily",
+   "topic": "Hospitals and care",
+   "date": "2026-12-14T09:27:03Z",
+   "summary": "A natural compound produced after eating pomegranates could hold the key to treating a common and notoriously difficult form of heart failure. Researchers discovered that urolithin A improved measures of heart function by up to 80% in…",
+   "image": "",
+   "id": "e9957e548b0e"
+  },
+  {
+   "title": "The brain’s cleaning system is being boosted in innovative – and risky – ways",
+   "url": "https://www.newscientist.com/article/2597660-the-brains-cleaning-system-is-being-boosted-in-innovative-and-risky-ways/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Biology",
+   "date": "2026-12-14T09:00:00Z",
+   "summary": "We knew that the brain's waste-disposal network, the glymphatic system, helps keep it healthy, but potential ways of boosting this action really came to light in 2026",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_319162416.jpg",
+   "id": "5125ee8ccb95"
+  },
+  {
+   "title": "Opinion: Fragrance is carrying beauty this festive season. Can the supply chain keep up?",
+   "url": "https://www.cosmeticsbusiness.com/fragrance-is-carrying-beauty-this-festive-season-can-supply-chain-keep-up",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-14T09:00:00Z",
+   "summary": "Fragrance is emerging as one of beauty’s biggest growth drivers this festive season, but surging demand is putting pressure on the supply chain. As brands race to capitalise on consumers’ appetite for scent, Darren Lavelle, Chief…",
+   "image": "",
+   "id": "77b425cc3882"
+  },
+  {
+   "title": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035430.htm",
+   "source": "ScienceDaily",
+   "topic": "Biology",
+   "date": "2026-12-14T03:34:29Z",
+   "summary": "Researchers estimate that nearly three-quarters of former NFL players who died between 2008 and 2023 had CTE, a degenerative brain disease associated with repeated head impacts. The striking findings reveal the potential extent of…",
+   "image": "",
+   "id": "a6d83c2855bf"
+  },
+  {
+   "title": "Scientists uncover a surprising reason why some children struggle with math",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
+   "source": "ScienceDaily",
+   "topic": "Hospitals and care",
+   "date": "2026-12-14T02:02:12Z",
+   "summary": "Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills. The findings could…",
+   "image": "",
+   "id": "5a971145a079"
+  },
+  {
+   "title": "Mom's gut health and biology during pregnancy help predict child's eczema risk",
+   "url": "https://medicalxpress.com/news/2026-12-mom-gut-health-biology-pregnancy.html",
+   "source": "Medical Xpress",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-14T01:30:01Z",
+   "summary": "Researchers from the National University of Singapore (NUS) have uncovered a maternal-prenatal biological profile that disrupts early-life gut microbial establishment in infants, increasing the risk of eczema development. These findings…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/moms-gut-health-and-bi.jpg",
+   "id": "0b74cc4f96ca"
+  },
+  {
+   "title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm",
+   "source": "ScienceDaily",
+   "topic": "Medicines",
+   "date": "2026-12-14T01:08:22Z",
+   "summary": "A widely prescribed osteoarthritis drug has failed a major clinical test, providing no meaningful improvement in knee pain, physical function, or joint inflammation. The unexpected findings have sent researchers back to the drawing board…",
+   "image": "",
+   "id": "bc276dbaac5b"
+  },
+  {
+   "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
+   "source": "ScienceDaily",
+   "topic": "Medicines",
+   "date": "2026-12-13T13:25:51Z",
+   "summary": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional…",
+   "image": "",
+   "id": "622cb4c26903"
+  },
+  {
+   "title": "Creatine may help build muscle and strength even without exercise",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+   "source": "ScienceDaily",
+   "topic": "Biology",
+   "date": "2026-12-13T05:47:39Z",
+   "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater…",
+   "image": "",
+   "id": "aca02b2cd981"
+  },
+  {
+   "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+   "source": "ScienceDaily",
+   "topic": "Medicines",
+   "date": "2026-12-13T02:00:44Z",
+   "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs…",
+   "image": "",
+   "id": "41b5248342af"
+  },
+  {
+   "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+   "source": "ScienceDaily",
+   "topic": "Biology",
+   "date": "2026-12-13T00:55:40Z",
+   "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that…",
+   "image": "",
+   "id": "4ab73114023f"
+  },
+  {
+   "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+   "source": "ScienceDaily",
+   "topic": "Medicines",
+   "date": "2026-12-12T13:52:12Z",
+   "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a…",
+   "image": "",
+   "id": "a11e72a5a7c1"
+  },
+  {
+   "title": "PCOS was renamed PMOS in 2026 – and 2 billion people took note",
+   "url": "https://www.newscientist.com/article/2599160-the-pcos-to-pmos-name-change-has-been-a-huge-success/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Hospitals and care",
+   "date": "2026-12-12T10:00:00Z",
+   "summary": "After decades of having a name based on misconceptions about the condition, the renaming of PCOS is seen as a milestone in the history of women’s health",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_320062035.jpg",
+   "id": "de3c5f835de7"
+  },
+  {
+   "title": "Comorbidity profiles linked to increased major depression risk in psoriasis",
+   "url": "https://medicalxpress.com/news/2026-12-comorbidity-profiles-linked-major-depression.html",
+   "source": "Medical Xpress",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-12T01:20:02Z",
+   "summary": "Baseline comorbidity profiles are associated with an increased risk for major depressive disorder (MDD) in patients with psoriasis, according to a study published online Dec. 7 in the Journal of Affective Disorders.",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/psoriasis.jpg",
+   "id": "6bb8eba0e437"
+  },
+  {
+   "title": "NHS drive to get surgery patients home up to 2 days earlier",
+   "url": "https://www.england.nhs.uk/2026/12/nhs-surgery-patients-home-2-days-earlier/",
    "source": "NHS England",
    "topic": "Hospitals and care",
-   "date": "2026-12-03T10:16:55Z",
-   "summary": "The NHS is managing a record-breaking flu wave, with England’s top doctor urging those eligible to get vaccinated as cases continue to rise. Figures published today show an average of 3,834 patients were in hospital beds with flu every day…",
+   "date": "2026-12-12T00:01:25Z",
+   "summary": "The NHS is scrapping its blanket no water before surgery rule, as part of a major drive to help patients recover faster and leave hospital almost 2 days sooner. The new national toolkit, known as DrEaMing, encourages hospitals to help…",
    "image": "",
-   "id": "eb3e4d3ad4e0"
+   "id": "62b1e4e89d08"
   },
   {
-   "title": "FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+",
-   "url": "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
+   "title": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial",
+   "url": "https://www.nature.com/articles/s41591-026-04848-y",
+   "source": "Nature Medicine",
+   "topic": "Hospitals and care",
+   "date": "2026-12-12T00:00:00Z",
+   "summary": "Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04848-y Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial",
+   "image": "",
+   "id": "f6a4f8ca5399"
+  },
+  {
+   "title": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
+   "url": "https://www.nature.com/articles/s41591-026-04847-z",
+   "source": "Nature Medicine",
+   "topic": "Medicines",
+   "date": "2026-12-12T00:00:00Z",
+   "summary": "Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04847-z Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
+   "image": "",
+   "id": "fb0ed773ef3f"
+  },
+  {
+   "title": "Over-exercising may accelerate ageing across multiple organs",
+   "url": "https://www.newscientist.com/article/2604139-over-exercising-may-accelerate-ageing-across-multiple-organs/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Longevity",
+   "date": "2026-12-11T17:50:46Z",
+   "summary": "Mice that did vigorous exercise for about 9 hours a week, the equivalent of around 11 to 15 hours a week in people, showed signs of accelerated ageing, but it's unclear whether this effect persists",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323739031.jpg",
+   "id": "4d30588e21fd"
+  },
+  {
+   "title": "Biologic drug may help treat persistent itch in patients with cancer",
+   "url": "https://medicalxpress.com/news/2026-12-biologic-drug-persistent-patients-cancer.html",
    "source": "Medical Xpress",
    "topic": "Medicines",
-   "date": "2026-12-03T02:40:04Z",
-   "summary": "The U.S. Food and Drug Administration has approved AbbVie's Rinvoq (upadacitinib; 15 mg once daily) for the treatment of adult and pediatric patients ages 12 years and older with nonsegmental vitiligo (NSV).",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/vitiligo.jpg",
-   "id": "58de49d0af3b"
+   "date": "2026-12-11T15:20:09Z",
+   "summary": "A Mount Sinai study offers early real-world evidence that nemolizumab, a biologic medication that targets a key pathway involved in itch, may be a treatment option for patients with active cancer or a history of cancer who are experiencing…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cancer-patient-2.jpg",
+   "id": "e662b01fc4c3"
   },
   {
-   "title": "APOE genotype modulates glial responses and myelin homeostasis during aging",
-   "url": "https://www.nature.com/articles/s43587-026-01283-z",
-   "source": "Nature Aging",
-   "topic": "Longevity",
-   "date": "2026-12-03T00:00:00Z",
-   "summary": "Nature Aging, Published online: 03 December 2026; doi:10.1038/s43587-026-01283-z Integrating glial single-cell RNA sequencing and cell-type-specific proteomics, this study reveals distinct effects of APOE on aging: APOE2 fosters resilient…",
-   "image": "",
-   "id": "33b913c9c283"
-  },
-  {
-   "title": "‘Bring healthcare outdoors’: How nature can benefit health",
-   "url": "https://www.healio.com/news/primary-care/20261202/bring-healthcare-outdoors-how-nature-can-benefit-health",
+   "title": "ACA premiums are rising 13% in 2027: What providers need to know",
+   "url": "https://www.healio.com/news/primary-care/20261211/aca-premiums-are-rising-13-in-2027-what-providers-need-to-know",
    "source": "Healio Dermatology",
    "topic": "Hospitals and care",
-   "date": "2026-12-02T21:33:28Z",
-   "summary": "Nature can reduce the risk for several adverse health outcomes and can be enjoyed in many ways across different environments, an expert said. Many patients feel nature plays a critical role and are willing to engage with it, but clinician…",
-   "image": "https://www.healio.com/~/media/slack-news/fm_im/misc/infographics/2026/11_november/pc1126saundermann_graphic_01_web.jpg?w=300",
-   "id": "76f20ee996a6"
+   "date": "2026-12-11T14:39:05Z",
+   "summary": "Marketplace premiums for the Affordable Care Act seem to be rising again this year, which will likely impact primary care practices, according to an expert. The average increase of finalized benchmark silver premiums is 13% for 2027 — the…",
+   "image": "https://www.healio.com/~/media/slack-news/fm_im/misc/infographics/2026/12_december/pc1226shalowitz_graphic_02_web.jpg?w=300",
+   "id": "3ca33d3764cf"
   },
   {
-   "title": "Why women over the age of 40 should consider taking creatine",
-   "url": "https://www.newscientist.com/article/2602149-why-women-over-the-age-of-40-should-consider-taking-creatine/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-   "source": "New Scientist",
+   "title": "Dermatologists propose global group to tackle ‘rampant’ social media misinformation",
+   "url": "https://www.healio.com/news/dermatology/20261211/dermatologists-propose-global-group-to-tackle-rampant-social-media-misinformation",
+   "source": "Healio Dermatology",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-11T14:11:52Z",
+   "summary": "A team of dermatologists proposed an international committee to respond to both immediate and long-term misinformation on social media, according to a viewpoint in the International Journal of Dermatology. In May, a report from the…",
+   "image": "https://www.healio.com/~/media/slack-news/dermatology/misc/infographics/2026/12_december/derm1226mcmullen_graphic01.jpg?w=300",
+   "id": "aae764311ad2"
+  },
+  {
+   "title": "K-wellness, fibremaxxing and body mists top Boots’ top 2026 beauty trends",
+   "url": "https://www.cosmeticsbusiness.com/k-wellness-fibremaxxing-and-body-mists-top-boots",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-11T12:40:00Z",
+   "summary": "Electrolytes, beauty tech, skin protection and playfulness were also among the UK health and beauty retailer’s breakthrough trends in 2026, based on sales and data from more than 17 million of its Advantage Card holders",
+   "image": "",
+   "id": "bec6495de3b8"
+  },
+  {
+   "title": "A simple pill could dramatically improve recovery after a stroke",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+   "source": "ScienceDaily",
+   "topic": "Medicines",
+   "date": "2026-12-11T12:20:30Z",
+   "summary": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days…",
+   "image": "",
+   "id": "2d54dd9fe978"
+  },
+  {
+   "title": "ASOS festive beauty pop-up to showcase Kylie Cosmetics, L’Oréal Paris and Anua",
+   "url": "https://www.cosmeticsbusiness.com/asos-pop-up-kylie-cosmetics-loreal-paris-anua",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-11T12:12:00Z",
+   "summary": "The Covent Garden, London, UK, pop-up will highlight the online retailer’s role as ‘The Stylist’, offering customers curated beauty edits and expert advice, and comes as ASOS Face + Body rebrands to ASOS Beauty",
+   "image": "",
+   "id": "79eef7c5a958"
+  },
+  {
+   "title": "Cosmetics Business picks: 6 new beauty launches for December 2026",
+   "url": "https://www.cosmeticsbusiness.com/cb-picks-6-new-beauty-launches-dec26",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-11T12:00:00Z",
+   "summary": "In our final new beauty products round-up of the year, uncover skin care from Drunk Elephant and K-beauty's Dr. Reju-All, a new foundation from Estée Lauder and Revive Collagen’s entry into functional drinks",
+   "image": "",
+   "id": "6c2e4ba787d6"
+  },
+  {
+   "title": "British Beauty Council's Beauty Clean Up campaign returns in 2027 highlighting ‘non-sexy issue’ of waste",
+   "url": "https://www.cosmeticsbusiness.com/british-beauty-council-beauty-clean-up-campaign-returns-2027",
+   "source": "Cosmetics Business",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-11T11:59:00Z",
+   "summary": "The council’s Sustainable Beauty Coalition’s industry-wide initiative ‘Beauty Clean Up’ will run throughout March next year to address the beauty waste issue, with a pop-up also planned during the month to highlight circular beauty…",
+   "image": "",
+   "id": "27280f6dc638"
+  },
+  {
+   "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+   "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+   "source": "MIT Technology Review",
    "topic": "Hospitals and care",
-   "date": "2026-12-02T20:07:40Z",
-   "summary": "Hormonal changes around perimenopause are known to cause sudden losses in muscle mass and function. Could creatine supplements help? Columnist Alice Klein takes a look",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322761790.jpg",
-   "id": "d4f811e49d28"
+   "date": "2026-12-11T10:00:00Z",
+   "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of…",
+   "image": "",
+   "id": "2c1b12bc3e93"
+  },
+  {
+   "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
+   "source": "ScienceDaily",
+   "topic": "Medicines",
+   "date": "2026-12-11T02:08:24Z",
+   "summary": "Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis…",
+   "image": "",
+   "id": "a39141c8b72c"
+  },
+  {
+   "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+   "source": "ScienceDaily",
+   "topic": "Longevity",
+   "date": "2026-12-11T00:59:55Z",
+   "summary": "Preparing a home-cooked meal at least once a week was linked to a roughly 25% lower risk of dementia, with the reduction reaching 67% among older adults with limited cooking skills. The findings suggest that the everyday mental and…",
+   "image": "",
+   "id": "ed0753438a81"
+  },
+  {
+   "title": "Delivering on the promise of cancer vaccines",
+   "url": "https://www.nature.com/articles/s41591-026-04827-3",
+   "source": "Nature Medicine",
+   "topic": "Medicines",
+   "date": "2026-12-11T00:00:00Z",
+   "summary": "Nature Medicine, Published online: 11 December 2026; doi:10.1038/s41591-026-04827-3 Recent results of a personalized neoantigen mRNA vaccine trial are invigorating cancer immunotherapy, but successful deployment and expansion of…",
+   "image": "",
+   "id": "7ad0c3bb1c2b"
+  },
+  {
+   "title": "Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2− early breast cancer in the monarchE trial",
+   "url": "https://www.nature.com/articles/s41591-026-04841-5",
+   "source": "Nature Medicine",
+   "topic": "Medicines",
+   "date": "2026-12-11T00:00:00Z",
+   "summary": "Nature Medicine, Published online: 11 December 2026; doi:10.1038/s41591-026-04841-5 Multiomic analyses of the phase 3 monarchE trial, including more than 3,000 patients with HR+, HER2− high-risk early breast cancer, support adjuvant…",
+   "image": "",
+   "id": "dc204406b829"
+  },
+  {
+   "title": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings",
+   "url": "https://www.nature.com/articles/s41591-026-04766-z",
+   "source": "Nature Medicine",
+   "topic": "Medicines",
+   "date": "2026-12-11T00:00:00Z",
+   "summary": "Nature Medicine, Published online: 11 December 2026; doi:10.1038/s41591-026-04766-z A multi-country observational cohort study examined Xpert MTB Host Response, hemoglobin and C-reactive protein as near-point-of-care tests for over 3,000…",
+   "image": "",
+   "id": "cc338cafe3ce"
+  },
+  {
+   "title": "Bridging time scales in epigenetic aging",
+   "url": "https://www.nature.com/articles/s43587-026-01295-9",
+   "source": "Nature Aging",
+   "topic": "Longevity",
+   "date": "2026-12-11T00:00:00Z",
+   "summary": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01295-9 How can rapid, noisy methylation dynamics give rise to epigenetic patterns that persist and change over a lifetime? Ciarchi and colleagues develop a…",
+   "image": "",
+   "id": "996df88a3d57"
+  },
+  {
+   "title": "TSPAN13 spatially organizes epidermal growth factor signaling to support divergent functional outcomes in senescence and cancer",
+   "url": "https://www.nature.com/articles/s43587-026-01272-2",
+   "source": "Nature Aging",
+   "topic": "Longevity",
+   "date": "2026-12-11T00:00:00Z",
+   "summary": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01272-2 Kim, Choi et al. identify a mechanism by which TSPAN13 regulates endosomal condensation and sustained signaling of EGFR, with divergent effects. In senescent…",
+   "image": "",
+   "id": "97f16cb78d32"
+  },
+  {
+   "title": "A temporal hierarchy determines epigenetic aging",
+   "url": "https://www.nature.com/articles/s43587-026-01268-y",
+   "source": "Nature Aging",
+   "topic": "Longevity",
+   "date": "2026-12-11T00:00:00Z",
+   "summary": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01268-y Processes of aging span temporal scales, from millisecond molecular events to physiological changes over decades. Here, using DNA methylation, the authors…",
+   "image": "",
+   "id": "9dffecb0b208"
+  },
+  {
+   "title": "Chronic diabetic foot wounds may cycle indefinitely through healing stages",
+   "url": "https://medicalxpress.com/news/2026-12-chronic-diabetic-foot-wounds-indefinitely.html",
+   "source": "Medical Xpress",
+   "topic": "Hospitals and care",
+   "date": "2026-12-10T19:00:06Z",
+   "summary": "Chronic diabetic foot wounds are a major global health challenge that can lead to amputation or death, and they impact up to a third of the more than 800 million people worldwide living with diabetes. Doctors have traditionally understood…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chronic-diabetic-foot.jpg",
+   "id": "cdc99250c822"
+  },
+  {
+   "title": "Mediterranean diet plus biologic may reduce psoriatic arthritis pain",
+   "url": "https://www.healio.com/news/dermatology/20261210/mediterranean-diet-plus-biologic-may-reduce-psoriatic-arthritis-pain",
+   "source": "Healio Dermatology",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-10T14:38:53Z",
+   "summary": "Combining biologic therapy with dietary intervention reduced psoriatic arthritis-associated pain, according to a study published in the Journal of Drugs in Dermatology. The analysis showed participants with psoriatic arthritis who adhered…",
+   "image": "https://www.healio.com/~/media/slack-news/dermatology/misc/infographics/2026/12_december/derm1226czerkasij_graphic01.jpg?w=300",
+   "id": "290aa880978d"
+  },
+  {
+   "title": "Older people who socialise with children live longer – even if they’re not relatives",
+   "url": "https://www.newscientist.com/article/2603706-older-people-who-socialise-with-children-live-longer-even-if-theyre-not-relatives/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Longevity",
+   "date": "2026-12-10T11:34:45Z",
+   "summary": "Interacting with children seems to improve our longevity, perhaps by encouraging physical activity or by being cognitively stimulating",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323725785.jpg",
+   "id": "db33b6017ed0"
+  },
+  {
+   "title": "New skin map could hold the key to curative eczema and psoriasis treatments",
+   "url": "https://medicalxpress.com/news/2026-12-skin-key-curative-eczema-psoriasis.html",
+   "source": "Medical Xpress",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-10T10:00:07Z",
+   "summary": "Researchers have uncovered hidden structures in the skin that appear to function as memory banks for inflammatory skin conditions like eczema and psoriasis. This could explain why these conditions recur in the same spots once medication is…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/skin-2.jpg",
+   "id": "f785c54f081e"
+  },
+  {
+   "title": "The next big weight-loss drug is already raising unexpected safety questions",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+   "source": "ScienceDaily",
+   "topic": "Medicines",
+   "date": "2026-12-10T04:49:17Z",
+   "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to…",
+   "image": "",
+   "id": "40eb74e37fef"
+  },
+  {
+   "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+   "source": "ScienceDaily",
+   "topic": "Medicines",
+   "date": "2026-12-10T01:15:44Z",
+   "summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual…",
+   "image": "",
+   "id": "cd42c470f970"
+  },
+  {
+   "title": "High costs of advanced melanoma highlight the need for early sun safety",
+   "url": "https://medicalxpress.com/news/2026-12-high-advanced-melanoma-highlight-early.html",
+   "source": "Medical Xpress",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-09T21:40:06Z",
+   "summary": "Australia has the highest incidence rates for skin cancer and melanoma in the world: 2 in 3 Australians will be diagnosed with skin cancer in their lifetime, and the disease causes more than 2,000 deaths each year. Melanoma is estimated to…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sunscreen.jpg",
+   "id": "b82cd4fe5182"
   }
  ]
 }
