@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:50:03Z",
+ "updated": "2026-12-28T16:58:47Z",
  "sources": [
   "ScienceDaily (Hospitals and care)",
   "ScienceDaily (Medicines)",
@@ -12,8 +12,6 @@
   "NHS England (Hospitals and care)",
   "STAT (Medicines)",
   "Fierce Healthcare (Hospitals and care)",
-  "Nature Medicine (Medicines)",
-  "Nature Aging (Longevity)",
   "New Scientist (Hospitals and care)",
   "MIT Technology Review (Biology)",
   "Medical Xpress (Cosmetics and skin)",
@@ -22,142 +20,792 @@
   "Healio Dermatology (Cosmetics and skin)"
  ],
  "top": [
-  "bc4ed1027882",
-  "1dcabddc5bbc",
-  "e9ed5ba33fd0",
-  "93d7b3543df9",
-  "2b62bc2fec38"
+  "caee1d36e156",
+  "bff315d0c5d3",
+  "184a01840270",
+  "10e61ffd56e5",
+  "d66b264cfd4e"
  ],
  "items": [
   {
-   "title": "PlaqueSAM—an AI-powered smartphone system for efficient dental plaque detection in preschool children",
-   "url": "https://medicalxpress.com/news/2026-12-plaquesam-ai-powered-smartphone-efficient.html",
-   "source": "Medical Xpress",
-   "topic": "Hospitals and care",
-   "date": "2026-12-21T15:40:10Z",
-   "summary": "A research team from the Faculty of Dentistry of the University of Hong Kong (HKU) has developed PlaqueSAM, an artificial intelligence (AI)-powered system that can detect dental plaque in preschool children using intraoral photographs…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/hku-dentistry-develops.jpg",
-   "id": "bc4ed1027882"
+   "title": "ACLM, Indiana launch statewide lifestyle medicine initiative",
+   "url": "https://www.healio.com/news/primary-care/20261228/aclm-indiana-launch-statewide-lifestyle-medicine-initiative",
+   "source": "Healio Dermatology",
+   "topic": "Medicines",
+   "date": "2026-12-28T16:32:43Z",
+   "summary": "The Indiana Department of Health, in partnership with the American College of Lifestyle Medicine, announced a statewide initiative aimed at improving chronic disease prevention and rural healthcare. According to a press release from the…",
+   "image": "https://www.healio.com/~/media/slack-news/fm_im/misc/infographics/2026/03_march/obgyn0326thompson_graphic_01.jpg",
+   "id": "caee1d36e156"
   },
   {
-   "title": "Q&A: Genetic analysis ties 14 genes to congenital heart defects, including four new candidates",
-   "url": "https://medicalxpress.com/news/2026-12-qa-genetic-analysis-genes-congenital.html",
+   "title": "Scientists develop nanoparticle treatment to activate immune attack on cancer",
+   "url": "https://medicalxpress.com/news/2026-12-scientists-nanoparticle-treatment-immune-cancer.html",
    "source": "Medical Xpress",
+   "topic": "Medicines",
+   "date": "2026-12-28T16:20:06Z",
+   "summary": "Researchers from the National University of Singapore have developed a novel approach to overcome cancer's immune defenses while attacking tumors directly. The breakthrough could enhance cancer immunotherapy, an emerging treatment that…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/scientists-develop-nan-2.jpg",
+   "id": "bff315d0c5d3"
+  },
+  {
+   "title": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
+   "url": "https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html",
+   "source": "Phys.org",
    "topic": "Biology",
-   "date": "2026-12-21T15:40:06Z",
-   "summary": "Uncovering the genetic causes of a heart defect is like looking for a needle in a haystack. Researchers in human genetics at the University of Oldenburg have shown how bioinformatics can massively speed up this search. The study was…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2024/heart-1.jpg",
-   "id": "a5e7572d9da7"
+   "date": "2026-12-28T16:20:04Z",
+   "summary": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check. Researchers from the University of Osaka and their collaborators have discovered that a membrane lipid…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/comparison-of-chloride.jpg",
+   "id": "184a01840270"
   },
   {
-   "title": "Social and behavioral factors affect surgery recovery in veterans",
-   "url": "https://medicalxpress.com/news/2026-12-social-behavioral-factors-affect-surgery.html",
+   "title": "Gamma-linolenic acid may help suppress excessive intestinal motility",
+   "url": "https://medicalxpress.com/news/2026-12-gamma-linolenic-acid-suppress-excessive.html",
+   "source": "Medical Xpress",
+   "topic": "Medicines",
+   "date": "2026-12-28T16:20:01Z",
+   "summary": "A research team from the Faculty of Pharmaceutical Sciences at Toho University has found that gamma-linolenic acid (GLA), an omega-6 fatty acid found in evening primrose oil and other plant oils, inhibits contraction of smooth muscle…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/gamma-linolenic-acid-m.jpg",
+   "id": "de0f4f9dc4c0"
+  },
+  {
+   "title": "FDA-cleared blood test helps improve accuracy of Alzheimer's diagnosis",
+   "url": "https://medicalxpress.com/news/2026-12-fda-blood-accuracy-alzheimer-diagnosis.html",
    "source": "Medical Xpress",
    "topic": "Hospitals and care",
-   "date": "2026-12-21T15:20:01Z",
-   "summary": "In a new study published in the Annals of Surgery, Yale School of Medicine researchers looked at U.S. veterans who underwent gastrointestinal surgery to see if social or behavioral factors had an impact on their post-surgery recovery. They…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2019/4-patient.jpg",
-   "id": "b34619abe34e"
+   "date": "2026-12-28T16:00:04Z",
+   "summary": "A blood test from St. Louis–based C2N Diagnostics, a Washington University startup, can accurately detect one of the brain changes of Alzheimer's disease in people with memory and thinking problems, and can substantially improve doctors'…",
+   "image": "https://scx2.b-cdn.net/gfx/news/2026/fda-cleared-blood-test.jpg",
+   "id": "449ad4db67e5"
   },
   {
-   "title": "Phase 2 trial of novel multiple myeloma CAR-T therapy finds high rate of complete response",
-   "url": "https://medicalxpress.com/news/2026-12-phase-trial-multiple-myeloma-car.html",
+   "title": "Researchers identify protein switch in early human embryonic development",
+   "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-28T16:00:01Z",
+   "summary": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found. When researchers reduced KLF17 levels, the first cell divisions proceeded normally, but few embryos could…",
+   "image": "https://scx2.b-cdn.net/gfx/news/2026/researchers-identify-p-18.jpg",
+   "id": "45f64e770382"
+  },
+  {
+   "title": "Relationships drive good practice management",
+   "url": "https://www.healio.com/news/ophthalmology/20261223/relationships-drive-good-practice-management",
+   "source": "Healio Dermatology",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-28T14:30:00Z",
+   "summary": "In his nearly 50 years in ophthalmic business, John B. Pinto has heard about the end of small independent practices many times. “Back when I started, people were saying there was no way solo practices would survive, and about every decade…",
+   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1126pinto__exclusive_graphic_02_web.jpg?w=300",
+   "id": "85e40e7e1fb3"
+  },
+  {
+   "title": "People booze more during the holidays and have the hangovers to show for it",
+   "url": "https://medicalxpress.com/news/2026-12-people-booze-holidays-hangovers.html",
    "source": "Medical Xpress",
    "topic": "Hospitals and care",
-   "date": "2026-12-21T15:00:10Z",
-   "summary": "Results of a phase 2 trial, presented by a researcher from the Mass General Brigham Cancer Institute, provide additional evidence that a new, investigational CAR-T therapy can provide a complete and lasting response for patients with…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/multiple-myeloma-1.jpg",
-   "id": "ccacdc3e1dfb"
+   "date": "2026-12-28T12:20:01Z",
+   "summary": "The holidays are an occasion for family, friends and festivities—and for boozing and hangovers as well, a new study says.",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/boozing.jpg",
+   "id": "0b3a73090222"
   },
   {
-   "title": "Medicare spending after joint replacement varies widely by where surgery takes place",
-   "url": "https://medicalxpress.com/news/2026-12-medicare-joint-varies-widely-surgery.html",
-   "source": "Medical Xpress",
-   "topic": "Hospitals and care",
-   "date": "2026-12-21T15:00:04Z",
-   "summary": "Medicare spent substantially different amounts on orthopedic surgery patients depending on where they had their operation, according to a study of more than 400,000 surgeries published in the Journal of the American College of Surgeons.…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/joint-replacement-surg.jpg",
-   "id": "e46bec9396fe"
+   "title": "'The Last of Us' fungus: Zombie-ant corpses really do last",
+   "url": "https://phys.org/news/2026-12-fungus-zombie-ant-corpses.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-28T12:00:01Z",
+   "summary": "Ahead of the 2027 return of HBO's popular post-apocalyptic drama, a study of the real-world fungus that inspired the show's zombifying infection has revealed that it causes ant corpses to \"hang on\"—both literally and figuratively—far…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/the-last-of-us-zombie.jpg",
+   "id": "4acd31f39aff"
   },
   {
-   "title": "The US was premature in approving a cancer-detecting blood test",
-   "url": "https://www.newscientist.com/article/2605582-the-us-was-premature-in-approving-a-cancer-detecting-blood-test/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-   "source": "New Scientist",
-   "topic": "Hospitals and care",
-   "date": "2026-12-21T14:55:48Z",
-   "summary": "Blood tests for detecting cancer shouldn't be rolled out without robust evidence that they save lives – the US's recent approval was premature, says Deborah Cohen",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324602147.jpg",
-   "id": "1dcabddc5bbc"
+   "title": "This invisible light could make indoor air safer",
+   "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+   "source": "MIT Technology Review",
+   "topic": "Biology",
+   "date": "2026-12-28T10:00:00Z",
+   "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new…",
+   "image": "",
+   "id": "acff034bb9ee"
   },
   {
-   "title": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-   "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
+   "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+   "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-28T09:30:00Z",
+   "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_609264354-1024x576.jpeg",
+   "id": "2cda574730b7"
+  },
+  {
+   "title": "Opinion: HIV prevention is being held back by American health policy",
+   "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-28T09:30:00Z",
+   "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP24149806388570-1024x576.jpg",
+   "id": "22a2f39c3001"
+  },
+  {
+   "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+   "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
    "source": "STAT",
    "topic": "Biology",
-   "date": "2026-12-21T14:46:55Z",
-   "summary": "China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area.",
-   "image": "https://www.statnews.com/wp-content/uploads/2020/01/MERS-virus-CDC-e1797864154454-1000x576.jpg",
-   "id": "e9ed5ba33fd0"
+   "date": "2026-12-28T09:30:00Z",
+   "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_188538682-1024x576.jpeg",
+   "id": "10e61ffd56e5"
   },
   {
-   "title": "Most pregnant patients stop antidepressants, nearly doubling risk of mental health emergencies",
-   "url": "https://medicalxpress.com/news/2026-12-pregnant-patients-antidepressants-mental-health.html",
+   "title": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
+   "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-28T09:30:00Z",
+   "summary": "STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2302883686-1024x576.jpg",
+   "id": "1ecbd2afc19c"
+  },
+  {
+   "title": "Landmark approvals of psychedelic drugs expected in 2027",
+   "url": "https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Medicines",
+   "date": "2026-12-28T08:00:00Z",
+   "summary": "A whole new avenue for helping people with treatment-resistant anxiety and depression could open up in the US in the coming year",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_320197270.jpg",
+   "id": "473c65d7123c"
+  },
+  {
+   "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+   "source": "ScienceDaily",
+   "topic": "Hospitals and care",
+   "date": "2026-12-27T16:03:59Z",
+   "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its…",
+   "image": "https://www.sciencedaily.com/images/1920/high-blood-pressure-monitor.webp",
+   "id": "d66b264cfd4e"
+  },
+  {
+   "title": "The mummy’s curse may be real, but it’s not supernatural",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+   "source": "ScienceDaily",
+   "topic": "Hospitals and care",
+   "date": "2026-12-27T15:58:36Z",
+   "summary": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated…",
+   "image": "https://www.sciencedaily.com/images/1920/egyptian-mummy-head-close.webp",
+   "id": "dc78af40260b"
+  },
+  {
+   "title": "Leisure-time exercise linked to lower risk of depression, anxiety and PTSD",
+   "url": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html",
    "source": "Medical Xpress",
    "topic": "Hospitals and care",
-   "date": "2026-12-21T14:40:08Z",
-   "summary": "More than 4 out of 5 pregnant people with depression or anxiety stopped taking prescribed antidepressant medications during pregnancy, a decision associated with almost twice the rate of mental health–related emergency department visits…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/pregnant-person-taking.jpg",
-   "id": "02de6030de18"
+   "date": "2026-12-27T13:00:02Z",
+   "summary": "The various health benefits of physical activity are widely known and well-documented. In addition to helping with weight management and improving the function of the heart, lungs, muscles and bones, exercise can improve people's mood and…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-links-physical-a-1.jpg",
+   "id": "00acb9fc999f"
   },
   {
-   "title": "Detox diets and foods might feel like they're doing us good, but what does the science say?",
-   "url": "https://medicalxpress.com/news/2026-12-detox-diets-foods-theyre-good.html",
+   "title": "Blocking just one protein supercharges the immune system against cancer",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+   "source": "ScienceDaily",
+   "topic": "Biology",
+   "date": "2026-12-27T01:41:20Z",
+   "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural…",
+   "image": "https://www.sciencedaily.com/images/1920/car-t-cell-therapy-attacking-cancer-cell.webp",
+   "id": "e16c4b036426"
+  },
+  {
+   "title": "Autism’s many genetic causes may share a surprising biological connection",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+   "source": "ScienceDaily",
+   "topic": "Biology",
+   "date": "2026-12-27T00:46:06Z",
+   "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays…",
+   "image": "https://www.sciencedaily.com/images/1920/genetic-neuroscience-human-brain-dna-mutation.webp",
+   "id": "85adabc87153"
+  },
+  {
+   "title": "Ebola death toll in DR Congo tops 7,000",
+   "url": "https://medicalxpress.com/news/2026-12-ebola-death-toll-dr-congo.html",
    "source": "Medical Xpress",
    "topic": "Hospitals and care",
-   "date": "2026-12-21T14:40:02Z",
-   "summary": "Do you feel sluggish, tired or bloated, or want to lose weight? Your social media feed likely has a new detox product or diet plan its sellers claim can help. The idea of a detox is far from new. Its origins can be traced back to ancient…",
-   "image": "https://scx2.b-cdn.net/gfx/news/2026/detox-diets-and-foods.jpg",
-   "id": "9cbc961543c9"
+   "date": "2026-12-26T20:54:49Z",
+   "summary": "The Ebola epidemic striking the Democratic Republic of Congo has killed more than 7,000 people out of nearly 14,000 confirmed cases, according to the latest data from local health authorities, reviewed by AFP on Saturday.",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/congo.jpg",
+   "id": "7282d01ee5a6"
   },
   {
-   "title": "Sweating may be key to more precise anesthesia",
-   "url": "https://medicalxpress.com/news/2026-12-key-precise-anesthesia.html",
+   "title": "Your biological age could change by years between breakfast and bedtime",
+   "url": "https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html",
+   "source": "Medical Xpress",
+   "topic": "Longevity",
+   "date": "2026-12-26T20:20:01Z",
+   "summary": "Aging clocks that estimate a person's biological age based on what the chemical tags on DNA look like or which genes are active in the body mostly rely on samples to make those estimates. Throughout the day, our bodies undergo several…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/biological-age-could-c.jpg",
+   "id": "c208285fa1ff"
+  },
+  {
+   "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "source": "ScienceDaily",
+   "topic": "Hospitals and care",
+   "date": "2026-12-26T13:54:53Z",
+   "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially…",
+   "image": "https://www.sciencedaily.com/images/1920/colon-cancer.webp",
+   "id": "c17a49148f65"
+  },
+  {
+   "title": "How long parents sleep predicts how long their children later sleep, study finds",
+   "url": "https://medicalxpress.com/news/2026-12-parents-children.html",
    "source": "Medical Xpress",
    "topic": "Hospitals and care",
-   "date": "2026-12-21T14:20:04Z",
-   "summary": "During surgery under general anesthesia, the body's responses to nociception are monitored. Nociception is the process by which the nervous system detects and processes potentially tissue-damaging stimuli. Nociceptive activity is closely…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sweating-may-be-key-to.jpg",
-   "id": "0691de2a7307"
+   "date": "2026-12-26T13:00:04Z",
+   "summary": "Sleep problems, anxiety and depression often emerge together, in some cases affecting more than one member of the same family. Understanding how sleep and mental health symptoms are connected and why related people sometimes share these…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/study-maps-links-betwe.jpg",
+   "id": "7dfb3f5223eb"
   },
   {
-   "title": "Discovery at brain cell junctions sheds light on a rare form of childhood epilepsy",
-   "url": "https://medicalxpress.com/news/2026-12-discovery-brain-cell-junctions-rare.html",
+   "title": "Scientists discover a surprising reason why your heart can’t heal itself",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+   "source": "ScienceDaily",
+   "topic": "Biology",
+   "date": "2026-12-26T12:50:01Z",
+   "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged…",
+   "image": "https://www.sciencedaily.com/images/1920/human-heart-anatomy-health-bandage.webp",
+   "id": "9061e6ea954d"
+  },
+  {
+   "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
+   "source": "ScienceDaily",
+   "topic": "Hospitals and care",
+   "date": "2026-12-26T12:06:22Z",
+   "summary": "A simple $60 blood test can identify lung cancer with remarkable accuracy by detecting the chemical fingerprints that tumors leave in the bloodstream. The technology eliminates the need for costly DNA sequencing and could also help doctors…",
+   "image": "https://www.sciencedaily.com/images/1920/dna-chip-blood-test.webp",
+   "id": "dc6c39c720fd"
+  },
+  {
+   "title": "Brighter night lights in the neighborhood linked to faster brain aging",
+   "url": "https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html",
+   "source": "Medical Xpress",
+   "topic": "Longevity",
+   "date": "2026-12-25T18:40:01Z",
+   "summary": "Our body's circadian rhythm is fine-tuned to the light and dark cycle of a 24-hour day. As the day moves from bright noon to soft dusk and then to a dark night, that rhythm prepares our body for a good night's sleep. The nights, however…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/brighter-night-lights.jpg",
+   "id": "c13701f4c4c0"
+  },
+  {
+   "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+   "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-25T16:00:02Z",
+   "summary": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University…",
+   "image": "https://scx2.b-cdn.net/gfx/news/2026/george-mason-researche-1.jpg",
+   "id": "d3a32364a566"
+  },
+  {
+   "title": "Disrupted TDP-43 protein interactions trigger ALS-like changes in mice",
+   "url": "https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html",
    "source": "Medical Xpress",
    "topic": "Biology",
-   "date": "2026-12-21T14:20:02Z",
-   "summary": "Scotty Sims worked for many years as a crisis counselor, but nothing could have prepared her for what happened when she gave birth to her daughter, Harper. Not yet a few hours old, Harper had already suffered multiple seizures. Nurses…",
-   "image": "https://scx2.b-cdn.net/gfx/news/2026/discovery-at-brain-cel-1.jpg",
-   "id": "ab0b0c7a54ac"
+   "date": "2026-12-25T15:10:01Z",
+   "summary": "Neurodegenerative conditions, disorders that cause the progressive deterioration and loss of nerve cells in the central nervous system (CNS), affect millions of people worldwide. Some of these conditions, including amyotrophic lateral…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/disrupted-tdp-43-prote.jpg",
+   "id": "4e677b572b92"
   },
   {
-   "title": "Standardizing SARS-CoV-2 test results across laboratories using the WHO International Standard",
-   "url": "https://medicalxpress.com/news/2026-12-standardizing-sars-cov-results-laboratories.html",
+   "title": "CRISPR gene editing delivers years of relief from severe sickle cell crises",
+   "url": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
    "source": "Medical Xpress",
-   "topic": "Hospitals and care",
-   "date": "2026-12-21T14:00:03Z",
-   "summary": "A research team led by Yoshikazu Ishii, a professor (special appointment) at The IDEC Institute, Hiroshima University, reports that an external quality assessment (EQA) framework can be used to harmonize the results of SARS-CoV-2 testing…",
-   "image": "https://scx2.b-cdn.net/gfx/news/2026/making-sars-cov-2-test.jpg",
-   "id": "7105527daebf"
+   "topic": "Biology",
+   "date": "2026-12-25T13:00:01Z",
+   "summary": "Days spent in extreme pain become a part of life for many living with sickle cell disease. The genetic blood disorder involves an abnormal form of hemoglobin that causes red blood cells to deform into a sickle or crescent shape. These…",
+   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/crispr-gene-editing-de.jpg",
+   "id": "e195f7ac0f58"
   },
   {
-   "title": "Chili fights weight gain in mice without the burn, scientists find",
-   "url": "https://medicalxpress.com/news/2026-12-chili-weight-gain-mice-scientists.html",
+   "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+   "source": "ScienceDaily",
+   "topic": "Hospitals and care",
+   "date": "2026-12-25T12:33:38Z",
+   "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing…",
+   "image": "https://www.sciencedaily.com/images/1920/health-heart-rate-cardiology.webp",
+   "id": "1c532e105ab8"
+  },
+  {
+   "title": "China shares lab findings on MERS cases: WHO",
+   "url": "https://medicalxpress.com/news/2026-12-china-lab-mers-cases.html",
    "source": "Medical Xpress",
    "topic": "Hospitals and care",
-   "date": "2026-12-21T14:00:01Z",
-   "summary": "For spicy food enthusiasts, the immediate, sweat-inducing burn of eating chili is a familiar thrill. For decades, the scientific consensus mirrored this sensory experience: Researchers believed that capsaicin—the chemical compound that…",
-   "image": "https://scx2.b-cdn.net/gfx/news/2026/ntu-singapore-scientis-7.jpg",
-   "id": "29ebc4dad339"
+   "date": "2026-12-25T11:50:01Z",
+   "summary": "China has shared laboratory findings from investigations into three human cases of Middle East respiratory syndrome (MERS), the World Health Organization said Thursday.",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2015/mers.png",
+   "id": "3a42e7d8aed7"
+  },
+  {
+   "title": "Ozempic may become less effective every time you stop and restart it",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+   "source": "ScienceDaily",
+   "topic": "Medicines",
+   "date": "2026-12-25T08:56:25Z",
+   "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of…",
+   "image": "https://www.sciencedaily.com/images/1920/ozempic-semaglutide-injection-pens.webp",
+   "id": "525b352c8c76"
+  },
+  {
+   "title": "A common dietary fat may be fueling chronic itching",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+   "source": "ScienceDaily",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-25T03:27:26Z",
+   "summary": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces…",
+   "image": "https://www.sciencedaily.com/images/1920/young-man-scratching-itchy-skin.webp",
+   "id": "525a2222b673"
+  },
+  {
+   "title": "How a parasite rewrites the rules of protein production",
+   "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-24T18:00:02Z",
+   "summary": "The molecular machinery that cells use to make proteins is remarkably similar across living organisms. Yet researchers at Whitehead Institute have found that a single-celled parasite regulates protein production quite differently from…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-a-parasite-rewrite.jpg",
+   "id": "f0c87c8b7ac3"
+  },
+  {
+   "title": "Bacteria can share defenses against viruses, a potential hurdle for phage therapy",
+   "url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-24T16:00:06Z",
+   "summary": "If you have a sore throat or an infection has set in from a cut, you can go to the doctor, get a prescription for penicillin, take a few tablets, and pretty quickly you're well again. The infection has been knocked out of your cells and…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/antibiotics-2.jpg",
+   "id": "08ba113c0cbb"
+  },
+  {
+   "title": "Mosquitoes that don't bite humans reveal a smaller hearing gap between males and females",
+   "url": "https://phys.org/news/2026-12-mosquitoes-dont-humans-reveal-smaller.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-24T16:00:04Z",
+   "summary": "Males of many human-biting mosquitoes find mates by hearing female wingbeats using sexually dimorphic auditory systems. Researchers are seeking to exploit these traits for sound-based mosquito population control strategies. Comparing…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sex-differences-in-the.jpg",
+   "id": "a24f3269c72a"
+  },
+  {
+   "title": "What makes human brain plasticity and maturation unique?",
+   "url": "https://phys.org/news/2026-12-human-brain-plasticity-maturation-unique.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-24T14:40:01Z",
+   "summary": "A study led by researchers at Harvard Medical School and Boston Children's Hospital offers new insight into what it is about our brains that allows us to think, learn and remember in ways that other species—even our closest relatives…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2019/6-dna.jpg",
+   "id": "4f6d016d22ca"
+  },
+  {
+   "title": "E-cigarette use, subfoveal choroidal thickening linked",
+   "url": "https://www.healio.com/news/ophthalmology/20261223/exclusive-ecigarette-use-associated-with-changes-in-subfoveal-choroidal-thickness",
+   "source": "Healio Dermatology",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-24T14:30:00Z",
+   "summary": "Exclusive e-cigarette use was linked to subfoveal choroidal thickening and outer retinal thinning among adults without ophthalmic disease, according to a cross-sectional study published in JAMA Ophthalmology. Although e-cigarettes are…",
+   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/infographics/2026/osn1226yoon_infographic.png?w=300",
+   "id": "8d65040c654d"
+  },
+  {
+   "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+   "source": "ScienceDaily",
+   "topic": "Biology",
+   "date": "2026-12-24T14:22:59Z",
+   "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new…",
+   "image": "",
+   "id": "5c4e5b1fecc9"
+  },
+  {
+   "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
+   "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-24T14:20:05Z",
+   "summary": "After a search covering nearly four decades, researchers have captured the first snapshot of the active form of the microbial enzyme that makes most of the world's methane, which is a major component of natural gas, the second-most-used…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/x-rays-capture-first-a.jpg",
+   "id": "2685dc2fbf16"
+  },
+  {
+   "title": "We finally know which neurons trigger the release of breast milk",
+   "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Biology",
+   "date": "2026-12-24T13:00:00Z",
+   "summary": "The discovery of nipple neurons that sense suckling and induce lactation could lead to a better understanding of why some people are unable to breastfeed",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_325007392.jpg",
+   "id": "7b89261e59e5"
+  },
+  {
+   "title": "What to consider when AI is right but patient care is wrong",
+   "url": "https://www.healio.com/news/pulmonology/20261224/qa-what-clinicians-should-consider-when-ai-is-right-but-care-is-wrong",
+   "source": "Healio Dermatology",
+   "topic": "Hospitals and care",
+   "date": "2026-12-24T12:44:41Z",
+   "summary": "ORLANDO — Just because an AI model provides the right diagnosis does not mean the patient will receive the best care because of the prediction, according to a speaker here. Shravan Kethireddy, MD, of Cleveland Clinic’s Integrated Hospital…",
+   "image": "https://www.healio.com/~/media/slack-news/pulmonology/misc/infographics/2026/pulm1126kethireddy_aimed26_graphic_1_web.jpg?w=300",
+   "id": "e2f9f56174ca"
+  },
+  {
+   "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "source": "ScienceDaily",
+   "topic": "Hospitals and care",
+   "date": "2026-12-24T11:11:57Z",
+   "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+   "image": "",
+   "id": "f3ffe535757b"
+  },
+  {
+   "title": "NHS gears up to send more patients home for Christmas",
+   "url": "https://www.england.nhs.uk/2026/12/nhs-gears-up-to-send-more-patients-home-for-christmas/",
+   "source": "NHS England",
+   "topic": "Hospitals and care",
+   "date": "2026-12-24T10:36:18Z",
+   "summary": "The NHS is ramping up efforts to get more patients who are fit to leave hospital safely home to their families ahead of Christmas. Figures published today show a 9% reduction in the number of patients in hospital with flu compared to the…",
+   "image": "",
+   "id": "8f1c9e98a6d4"
+  },
+  {
+   "title": "Opinion: Women’s health needs more than recognition. It needs science",
+   "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-24T09:30:00Z",
+   "summary": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-1755569288-1024x576.jpg",
+   "id": "6a49d2468fbf"
+  },
+  {
+   "title": "We’ll soon find out if banning social media boosts children’s mental health",
+   "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Hospitals and care",
+   "date": "2026-12-24T08:00:00Z",
+   "summary": "Social media has been implicated in worsening mental health problems among young people. In 2027, the results of the first randomised trial into the issue will confirm whether these concerns are valid",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322771242_a14229.jpg",
+   "id": "c4ad213d26a3"
+  },
+  {
+   "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+   "source": "ScienceDaily",
+   "topic": "Longevity",
+   "date": "2026-12-24T05:33:48Z",
+   "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential…",
+   "image": "",
+   "id": "552ab63d30cc"
+  },
+  {
+   "title": "Zebra finches use the same brain clock to remember songs and sing them",
+   "url": "https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-23T21:20:04Z",
+   "summary": "The distinctive song of a zebra finch—a reliable sequence of sounds that the bird sings again and again, never missing a beat—is the result of months of practice. Baby songbirds learn their tune from a parent, then fine-tune their own song…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/memory-clocks.jpg",
+   "id": "ebc04b4563ce"
+  },
+  {
+   "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+   "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Hospitals and care",
+   "date": "2026-12-23T19:00:00Z",
+   "summary": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
+   "image": "https://www.statnews.com/wp-content/uploads/2018/05/Tyler-Clites-copy-1024x576.jpg",
+   "id": "8ffb746956fc"
+  },
+  {
+   "title": "New vaccine tested in mice may prevent stomach cancer",
+   "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-23T19:00:00Z",
+   "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_183521010-1024x576.jpeg",
+   "id": "e9875d5bb128"
+  },
+  {
+   "title": "How the skin's immune system finds its balance after stem cell transplantation",
+   "url": "https://medicalxpress.com/news/2026-12-skin-immune-stem-cell-transplantation.html",
+   "source": "Medical Xpress",
+   "topic": "Biology",
+   "date": "2026-12-23T18:20:10Z",
+   "summary": "A stem cell transplant can give patients with blood cancer a new immune system—yet part of their old one lives on in the skin. Researchers have now discovered that transplantation profoundly alters the balance between different types of…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-the-skins-immune-s.jpg",
+   "id": "f44fdf22e6f8"
+  },
+  {
+   "title": "Uncovering how routine sonication preferentially fragments disordered proteins in proteomics",
+   "url": "https://phys.org/news/2026-12-uncovering-routine-sonication-preferentially-fragments.html",
+   "source": "Phys.org",
+   "topic": "Biology",
+   "date": "2026-12-23T18:00:06Z",
+   "summary": "A research team led by Junior Associate Professor Mio Iwasaki (Department of Life Science Frontiers, Center for iPS Cell Research and Application (CiRA), Kyoto University) has revealed that sonication—a standard step in proteomic sample…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/uncovering-how-routine.jpg",
+   "id": "508eaddb5a00"
+  },
+  {
+   "title": "AI shows promise in diagnosing lymphoma in dogs",
+   "url": "https://phys.org/news/2026-12-ai-lymphoma-dogs.html",
+   "source": "Phys.org",
+   "topic": "Hospitals and care",
+   "date": "2026-12-23T17:00:04Z",
+   "summary": "When evaluating a dog for lymphoma, veterinary specialists sometimes face a question that requires a closer count: Are enough abnormal-looking cells present to indicate cancer?",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-researchers-looks-in.jpg",
+   "id": "f4fb7d0e6666"
+  },
+  {
+   "title": "Bill introduced to ban prediction market bets on clinical trials",
+   "url": "https://www.healio.com/news/optometry/20261223/bill-introduced-to-ban-prediction-market-bets-on-clinical-trials-approvals",
+   "source": "Healio Dermatology",
+   "topic": "Medicines",
+   "date": "2026-12-23T14:53:19Z",
+   "summary": "A bill that would ban the use of prediction markets for betting on the outcomes of clinical trials has been introduced in the House of Representatives. The bill would also ban prediction markets like Polymarket and Kalshi from taking bets…",
+   "image": "https://www.healio.com/~/media/slack-news/optometry/misc/infographics/2026/pcon1226prediction_graphic.jpg?w=300",
+   "id": "04f67b6ae905"
+  },
+  {
+   "title": "Decoding the neuroscience of chronic itch in atopic dermatitis",
+   "url": "https://medicalxpress.com/news/2026-12-decoding-neuroscience-chronic-atopic-dermatitis.html",
+   "source": "Medical Xpress",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-23T14:40:05Z",
+   "summary": "Atopic dermatitis (AD) is a chronic inflammatory skin condition commonly associated with persistent itching. In such cases, antihistamines and other skin-targeting treatments are used to treat persistent itch, yet it remains difficult to…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/decoding-the-neuroscie.jpg",
+   "id": "82e5966b7bfc"
+  },
+  {
+   "title": "How health insurance decides who deserves care and coverage",
+   "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-23T14:38:55Z",
+   "summary": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed.",
+   "image": "https://www.statnews.com/wp-content/uploads/2025/03/GettyImages-2187619311-1024x576.jpg",
+   "id": "c8eb72c87b35"
+  },
+  {
+   "title": "Menopausal hormone therapy benefits likely do not extend to skin",
+   "url": "https://www.healio.com/news/dermatology/20261216/menopausal-hormone-therapy-benefits-likely-do-not-extend-to-skin",
+   "source": "Healio Dermatology",
+   "topic": "Longevity",
+   "date": "2026-12-23T14:00:00Z",
+   "summary": "Limited data suggest menopausal hormone therapy may benefit some skin-aging parameters, but they do not demonstrate meaningful improvements in facial outcomes, according to a systematic review. Among five double-blind, randomized…",
+   "image": "https://www.healio.com/~/media/slack-news/dermatology/misc/infographics/2026/12_december/derm1226fleshner_og.jpg?w=300",
+   "id": "33f50a3ede9f"
+  },
+  {
+   "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+   "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-23T09:30:00Z",
+   "summary": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/LabDish_Frame_-risky-experiment-1024x576.jpg",
+   "id": "29c6819e1e7a"
+  },
+  {
+   "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+   "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-23T09:30:00Z",
+   "summary": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_606224308-1024x576.jpeg",
+   "id": "2b61190487bd"
+  },
+  {
+   "title": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+   "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-23T09:30:00Z",
+   "summary": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/haley-friesen-stat-lowry-02-74a0093-review-1024x576.jpg",
+   "id": "acf88ea6dbbd"
+  },
+  {
+   "title": "3 numbers to watch in the struggle against chronic disease",
+   "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss",
+   "source": "STAT",
+   "topic": "Medicines",
+   "date": "2026-12-23T09:30:00Z",
+   "summary": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/3towatch-chronicillness-1024x576.jpg",
+   "id": "27ac887e9392"
+  },
+  {
+   "title": "The inside of the human womb may be as bright as moonlight",
+   "url": "https://www.newscientist.com/article/2605827-the-inside-of-the-human-womb-may-be-as-bright-as-moonlight/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Hospitals and care",
+   "date": "2026-12-23T00:01:00Z",
+   "summary": "The human womb isn't a place of pitch-black darkness, new modelling suggests. Instead, the amount of light that travels through the skin to reach the fetus is equivalent to the brightness of moonlight",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324926372.jpg",
+   "id": "0b0f91f0d32d"
+  },
+  {
+   "title": "Estrogen face cream is all over social media. Does it really work?",
+   "url": "https://medicalxpress.com/news/2026-12-estrogen-cream-social-media.html",
+   "source": "Medical Xpress",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-22T23:20:04Z",
+   "summary": "Social media influencers are promoting estrogen cream as a fix for aging facial skin, but dermatologists say there's little proof it visibly helps.",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/skin-cream.jpg",
+   "id": "faeed7f68c12"
+  },
+  {
+   "title": "Tobacco smoke residue may enter young children's bodies through skin",
+   "url": "https://medicalxpress.com/news/2026-12-tobacco-residue-young-children-bodies.html",
+   "source": "Medical Xpress",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-22T21:40:04Z",
+   "summary": "A child's skin may play a bigger role in tobacco smoke exposure than scientists previously realized. New research from Cincinnati Children's found that children with eczema and weaker skin barriers had higher blood levels of a nicotine…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tobacco-smoke-residue.jpg",
+   "id": "db4f8f7fb395"
+  },
+  {
+   "title": "A bizarre contagious cancer is spreading from fish to fish",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+   "source": "ScienceDaily",
+   "topic": "Biology",
+   "date": "2026-12-22T18:40:30Z",
+   "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could…",
+   "image": "",
+   "id": "ff33cbc4fff1"
+  },
+  {
+   "title": "Biological clocks can give very different results at different times of the day",
+   "url": "https://www.newscientist.com/article/2605960-biological-clocks-can-give-very-different-reults-at-different-times-of-the-day/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Longevity",
+   "date": "2026-12-22T17:00:00Z",
+   "summary": "Clocks that gauge our biological age, which can diverge from our chronological one, are increasingly popular. But the results of two tests a few hours apart can drastically differ",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324591151.jpg",
+   "id": "f9c2f8503e7b"
+  },
+  {
+   "title": "Cataracts, bladders and rashes: The medical conditions named after Christmas trees",
+   "url": "https://medicalxpress.com/news/2026-12-cataracts-bladders-rashes-medical-conditions.html",
+   "source": "Medical Xpress",
+   "topic": "Hospitals and care",
+   "date": "2026-12-22T16:40:06Z",
+   "summary": "Somewhere in a hospital, a radiologist is looking at a bladder that resembles a fir tree. Down the corridor, an eye specialist is peering at a lens that glitters like tinsel. Doctors might not be known for their festive spirit, but they…",
+   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/christmas-tree-1.jpg",
+   "id": "0a2d43ecb0fb"
+  },
+  {
+   "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+   "source": "ScienceDaily",
+   "topic": "Longevity",
+   "date": "2026-12-22T15:37:12Z",
+   "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive…",
+   "image": "",
+   "id": "5b236d599932"
+  },
+  {
+   "title": "Senate confirms Saphier as surgeon general",
+   "url": "https://www.healio.com/news/primary-care/20261222/senate-confirms-saphier-as-surgeon-general",
+   "source": "Healio Dermatology",
+   "topic": "Hospitals and care",
+   "date": "2026-12-22T14:34:17Z",
+   "summary": "The U.S. Senate has confirmed Nicole Saphier, MD, as surgeon general. HHS congratulated Saphier, a radiologist and director of breast imaging at Memorial Sloan Kettering Cancer Center Monmouth, on her confirmation in a press release on…",
+   "image": "https://www.healio.com/~/media/slack-news/generic-infographics/2023/generic-breaking-news.jpg?w=300",
+   "id": "12c9ab075c3a"
+  },
+  {
+   "title": "Smoking less, not just quitting, may reduce psoriasis risk",
+   "url": "https://www.healio.com/news/dermatology/20261216/smoking-less-not-just-quitting-may-reduce-psoriasis-risk",
+   "source": "Healio Dermatology",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-22T14:00:00Z",
+   "summary": "Smoking reduction, even without complete cessation, was associated with a reduced risk for developing psoriasis, according to a research letter published in JAMA Dermatology. This benefit was seen in patients with psoriasis vulgaris and…",
+   "image": "https://www.healio.com/~/media/slack-news/dermatology/misc/infographics/2026/12_december/derm1226kim_graphic_01.jpg?w=300",
+   "id": "a442af38c5fc"
+  },
+  {
+   "title": "Healthcare professionals needed in data center discussions",
+   "url": "https://www.healio.com/news/pulmonology/20261221/healthcare-professionals-needed-in-data-center-discussions-now-to-protect-public-health",
+   "source": "Healio Dermatology",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-22T12:38:45Z",
+   "summary": "Editor’s Note: This is part two of a two-part Healio Exclusive series on the impact of data centers on health. Part one can be viewed here. Since 2016, the number of data centers operating in the U.S. has grown from 521 to 1,472 in 2026…",
+   "image": "https://www.healio.com/~/media/slack-news/pulmonology/misc/infographics/2026/pulm1026datacenters_el-hasan.jpg?w=300",
+   "id": "59aea2a7c7ba"
+  },
+  {
+   "title": "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?",
+   "url": "https://www.newscientist.com/article/2602270-can-we-boost-our-own-glp-1-as-an-alternative-to-drugs-like-ozempic/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Medicines",
+   "date": "2026-12-22T10:30:00Z",
+   "summary": "Weight-loss drugs based on satiety hormones such as GLP-1 are incredibly effective, but research is revealing many ways to stimulate your natural levels",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322915970.jpg",
+   "id": "a61f4bc24b50"
+  },
+  {
+   "title": "Cabaletta pauses autoimmune CAR T program after patient death",
+   "url": "https://www.healio.com/news/rheumatology/20261221/cabaletta-bio-pauses-car-tcell-program-in-autoimmune-diseases-after-patient-death",
+   "source": "Healio Dermatology",
+   "topic": "Hospitals and care",
+   "date": "2026-12-22T10:30:00Z",
+   "summary": "Cabaletta Bio has announced a voluntary pause of its entire RESET clinical trial program studying the chimeric antigen receptor T-cell therapy resecabtagene autoleucel after the death of an enrolled patient. The death occurred in the…",
+   "image": "https://www.healio.com/~/media/slack-news/rheumatology/misc/infographics/2026/rh1226cabaletta_graphic_01.jpg?w=300",
+   "id": "9e38896a68df"
+  },
+  {
+   "title": "Antibody treatments are about to take a huge leap forward",
+   "url": "https://www.newscientist.com/article/2605662-antibody-treatments-are-about-to-take-a-huge-leap-forward/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Medicines",
+   "date": "2026-12-22T09:00:00Z",
+   "summary": "Antibodies are incredibly powerful medicines but also hard to manufacture, greatly limiting their use. That's about to change, says columnist Michael Le Page, which could help save us from everything from another pandemic to…",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324508078.jpg",
+   "id": "0e4f22fb3f82"
+  },
+  {
+   "title": "Darkness shouldn’t be something we have to journey to find",
+   "url": "https://www.newscientist.com/article/2605819-darkness-shouldnt-be-something-we-have-to-journey-to-find/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
+   "source": "New Scientist",
+   "topic": "Hospitals and care",
+   "date": "2026-12-21T21:07:50Z",
+   "summary": "Christmas lights can be charming, but our overly bright winter nights are taking a toll on us, says Richard Smyth",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324886159.jpg",
+   "id": "954f4178be95"
+  },
+  {
+   "title": "Senate passes healthcare reform package; medical societies react",
+   "url": "https://www.healio.com/news/primary-care/20261221/senate-passes-healthcare-reform-package-medical-societies-react",
+   "source": "Healio Dermatology",
+   "topic": "Cosmetics and skin",
+   "date": "2026-12-21T20:28:47Z",
+   "summary": "The U.S. Senate has passed a new healthcare reform package, sending the legislation to the president’s desk to be signed into law. The bipartisan Health Care Extenders and Improvement Act, which overwhelmingly passed the House on Dec. 14.…",
+   "image": "https://www.healio.com/~/media/slack-news/allergy_asthma/stock-photos/capitol_stock.jpg?w=300",
+   "id": "b51aa5c82445"
+  },
+  {
+   "title": "The standard of care in heart disease prediction may downplay risk among breast cancer survivors",
+   "url": "https://www.nih.gov/news-and-media/news/standard-care-heart-disease-prediction-may-downplay-risk-among-breast-cancer",
+   "source": "NIH",
+   "topic": "Medicines",
+   "date": "2026-12-21T14:14:38Z",
+   "summary": "NIH researchers improved estimates by accounting for cancer-specific factors.",
+   "image": "",
+   "id": "22309834e39d"
   },
   {
    "title": "‘Their choice’: Don’t shy away from discussing birth control for adolescent acne",
@@ -170,53 +818,13 @@
    "id": "4608ada75e16"
   },
   {
-   "title": "About 3% of surveyed adults in Japan report children showing interest in or touching tobacco displays",
-   "url": "https://medicalxpress.com/news/2026-12-surveyed-adults-japan-children-tobacco.html",
-   "source": "Medical Xpress",
-   "topic": "Hospitals and care",
-   "date": "2026-12-21T13:50:01Z",
-   "summary": "In Japan, point-of-sale (POS) tobacco advertising is permitted, with its regulation relying largely on voluntary compliance with the guidelines issued by the Ministry of Finance. In convenience stores and other retail settings, promotional…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/japanese-survey-finds.jpg",
-   "id": "46b11379a856"
-  },
-  {
-   "title": "Q&A: Your genome has its own particular architecture. It impacts your health more than you realize",
-   "url": "https://phys.org/news/2026-12-qa-genome-architecture-impacts-health.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-21T13:10:01Z",
-   "summary": "Your cells contain chromosomes made of double-stranded DNA. If the DNA in a single cell were stretched out end to end, it would reach nearly 6 feet (1.8 meters). To pack that much information into each cell, the DNA is tightly and…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/genome-4.jpg",
-   "id": "93d7b3543df9"
-  },
-  {
-   "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-21T13:00:53Z",
-   "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the…",
-   "image": "https://www.sciencedaily.com/images/1920/disintegrating-dna.webp",
-   "id": "53219799b96b"
-  },
-  {
-   "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-21T12:46:52Z",
-   "summary": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 other genes, many…",
-   "image": "https://www.sciencedaily.com/images/1920/biological-dna-structure-with-gene-mutation.webp",
-   "id": "0277f83ee79e"
-  },
-  {
    "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
    "source": "ScienceDaily",
    "topic": "Longevity",
    "date": "2026-12-21T12:23:15Z",
    "summary": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia…",
-   "image": "https://www.sciencedaily.com/images/1920/brain-missing-puzzle-pieces-degenerative-diseases.webp",
+   "image": "",
    "id": "2b62bc2fec38"
   },
   {
@@ -226,18 +834,8 @@
    "topic": "Medicines",
    "date": "2026-12-21T12:20:37Z",
    "summary": "Study to test safety, efficacy of low-dose naltrexone for reducing fatigue.",
-   "image": "https://www.nih.gov/sites/default/files/styles/social_share/public/2026-12/20261221-niaid.jpg?h=10d202d3&itok=MVRtm1i2",
+   "image": "",
    "id": "e4822b1feb72"
-  },
-  {
-   "title": "DNA could help track water contamination from leaky septic systems",
-   "url": "https://phys.org/news/2026-12-dna-track-contamination-leaky-septic.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-21T12:00:01Z",
-   "summary": "Researchers at the University of Cincinnati showed how mitochondrial DNA testing can help protect drinking water by tracking sources of contamination.",
-   "image": "https://scx2.b-cdn.net/gfx/news/2026/dna-could-help-track-w-1.jpg",
-   "id": "f56efb1db947"
   },
   {
    "title": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey",
@@ -250,106 +848,6 @@
    "id": "f88042deb63f"
   },
   {
-   "title": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
-   "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-21T09:30:00Z",
-   "summary": "“The debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.”",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_576976527-1024x576.jpeg",
-   "id": "10ebe399d343"
-  },
-  {
-   "title": "Opinion: Incarcerated people should have the right to die",
-   "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-21T09:30:00Z",
-   "summary": "“Surviving in prison is hard; dying in prison is harder,” writes Patrick Irving, who is currently incarcerated.",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP091222131574-1024x576.jpg",
-   "id": "7c15d895dde7"
-  },
-  {
-   "title": "Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt",
-   "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-21T09:30:00Z",
-   "summary": "Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_2231037039-1024x576.jpeg",
-   "id": "2b51d167054d"
-  },
-  {
-   "title": "These 3 common sleep habits may be quietly aging your brain",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
-   "source": "ScienceDaily",
-   "topic": "Longevity",
-   "date": "2026-12-21T01:24:24Z",
-   "summary": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs…",
-   "image": "https://www.sciencedaily.com/images/1920/sleepless-man-alarm-clock-bed-insomnia.webp",
-   "id": "69df7d966233"
-  },
-  {
-   "title": "Sugar transport in plants is key to crop yields and plant protection",
-   "url": "https://phys.org/news/2026-12-sugar-key-crop-yields.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-21T00:30:01Z",
-   "summary": "How does sugar travel from a plant's leaves to its fruits, roots or tubers? The phloem is responsible for transporting nutrients. It carries energy-rich substances produced during photosynthesis to the plant's organs and, as a result, also…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/2-wissenschaftlerinnen.jpg",
-   "id": "422235dc3aec"
-  },
-  {
-   "title": "Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an APOE3 Christchurch homozygote: a case report",
-   "url": "https://www.nature.com/articles/s41591-026-04865-x",
-   "source": "Nature Medicine",
-   "topic": "Longevity",
-   "date": "2026-12-21T00:00:00Z",
-   "summary": "Nature Medicine, Published online: 21 December 2026; doi:10.1038/s41591-026-04865-x Author Correction: Resistance to autosomal dominant Alzheimer’s disease in an APOE3 Christchurch homozygote: a case report",
-   "image": "",
-   "id": "b6c37a098b03"
-  },
-  {
-   "title": "Marine invertebrates offer clues to fertility and aging",
-   "url": "https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html",
-   "source": "Phys.org",
-   "topic": "Longevity",
-   "date": "2026-12-20T20:00:01Z",
-   "summary": "At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus. After all, it is a spineless creature that forms colonies on the seafloor…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/marine-invertebrates-o.jpg",
-   "id": "4220a7b618c4"
-  },
-  {
-   "title": "In vivo phage display uncovers distinct peptide organization in whole organs and tissues",
-   "url": "https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-20T18:00:01Z",
-   "summary": "Peptides are naturally occurring chains of amino acids that can be used to treat various diseases. The discovery of new peptides facilitates the development of new therapies, and research has usually focused on identifying individual…",
-   "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/mapping-an-organized-p.jpg",
-   "id": "26ff5eccc533"
-  },
-  {
-   "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-   "source": "ScienceDaily",
-   "topic": "Hospitals and care",
-   "date": "2026-12-20T14:22:17Z",
-   "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming…",
-   "image": "",
-   "id": "60a6087441d6"
-  },
-  {
-   "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-20T13:44:02Z",
-   "summary": "Scientists have identified a protein released by the brain’s immune cells that helps Parkinson’s disease spread from neuron to neuron. Blocking this protein with antibodies prevented the spread of damage in laboratory experiments, opening…",
-   "image": "https://www.sciencedaily.com/images/1920/human-brain-cells-affected-by-parkinsons-disease.webp",
-   "id": "44adc869786b"
-  },
-  {
    "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
    "url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
    "source": "ScienceDaily",
@@ -360,146 +858,6 @@
    "id": "0dcb5e0aaa5c"
   },
   {
-   "title": "Two natural molecules could rival Ozempic with fewer side effects",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
-   "source": "ScienceDaily",
-   "topic": "Medicines",
-   "date": "2026-12-20T12:06:44Z",
-   "summary": "Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs of nausea. The findings could pave the…",
-   "image": "https://www.sciencedaily.com/images/1920/weight-loss-molecule-woman.webp",
-   "id": "0be2d80c30eb"
-  },
-  {
-   "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
-   "source": "ScienceDaily",
-   "topic": "Longevity",
-   "date": "2026-12-20T03:56:33Z",
-   "summary": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in…",
-   "image": "https://www.sciencedaily.com/images/1920/fresh-garlic-close.webp",
-   "id": "1767c6278469"
-  },
-  {
-   "title": "Why do some people develop an irregular heartbeat 40 years too early?",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005702.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-20T01:45:32Z",
-   "summary": "Scientists have uncovered how rare mutations and common variations in our DNA can combine to disrupt the heart’s natural rhythm, potentially triggering atrial fibrillation at a surprisingly young age. The discovery could pave the way for…",
-   "image": "https://www.sciencedaily.com/images/1920/health-heart-rate-cardiology.webp",
-   "id": "d8f8acaf024c"
-  },
-  {
-   "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
-   "url": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-19T17:00:02Z",
-   "summary": "For thousands of years, people have relied on the yeast species Saccharomyces cerevisiae to make food and drink. Kveik is a distinctive variety of this yeast that has been used to brew beer in Western Norway for generations.",
-   "image": "https://scx2.b-cdn.net/gfx/news/2026/detail-of-a-yeast-ring.jpg",
-   "id": "a21f5a18c909"
-  },
-  {
-   "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
-   "source": "ScienceDaily",
-   "topic": "Hospitals and care",
-   "date": "2026-12-19T14:54:13Z",
-   "summary": "Researchers have developed an AI system that can make everyday meals healthier and more affordable by swapping just one to three ingredients. Computational tests showed that these simple changes could improve nutritional quality by 10%…",
-   "image": "",
-   "id": "ab814d6e2d83"
-  },
-  {
-   "title": "AI can predict your risk of death from just one photo of your face",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
-   "source": "ScienceDaily",
-   "topic": "Hospitals and care",
-   "date": "2026-12-19T14:42:02Z",
-   "summary": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify…",
-   "image": "",
-   "id": "e54136d5a588"
-  },
-  {
-   "title": "Accidental discovery leads to a flu test that uses an airborne signal",
-   "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
-   "source": "Phys.org",
-   "topic": "Hospitals and care",
-   "date": "2026-12-19T14:00:01Z",
-   "summary": "Imagine a small device—much like a smoke detector—mounted on the ceiling, keeping watch for airborne influenza particles. The technology could be installed in classrooms, hospitals or livestock barns to help prevent unnecessary…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-invent-tec-2.jpg",
-   "id": "000332820716"
-  },
-  {
-   "title": "Opinion: What do students gain from the first two years of medical school?",
-   "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-19T12:00:00Z",
-   "summary": "“Medical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,” writes a reader.",
-   "image": "https://www.statnews.com/wp-content/uploads/2023/11/LettersToEditor_v2_Illustration_MollyFerguson_112723-1024x576.jpg",
-   "id": "1a8a499b1d58"
-  },
-  {
-   "title": "How a bacterial motor captures proteins during membrane translocation",
-   "url": "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-19T01:20:01Z",
-   "summary": "Living cells constantly synthesize proteins, many of which must cross biological membranes to reach the places where they carry out their functions. In bacteria, many unfolded protein chains pass through a membrane channel called SecYEG in…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-a-bacterial-motor.jpg",
-   "id": "8972ab85fb6c"
-  },
-  {
-   "title": "Christmas ice rink advice after sharp rise in over 60s skating injuries",
-   "url": "https://www.england.nhs.uk/2026/12/christmas-ice-rink-advice-after-sharp-rise-in-over-60s-skating-injuries/",
-   "source": "NHS England",
-   "topic": "Hospitals and care",
-   "date": "2026-12-19T00:01:44Z",
-   "summary": "Families and friends planning a trip to a Christmas ice rink are being encouraged to take extra care following a sharp rise in the over 60s suffering skating injuries. New analysis from NHS England has identified a 62% increase in the…",
-   "image": "",
-   "id": "554aefe2e278"
-  },
-  {
-   "title": "Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections",
-   "url": "https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html",
-   "source": "Phys.org",
-   "topic": "Medicines",
-   "date": "2026-12-18T21:40:01Z",
-   "summary": "Dozens of different bacteria, fungi and viruses can cause pneumonia, making therapeutic decisions difficult. Treating an infection caused by a particular bacterium, Klebsiella pneumoniae, is even more challenging for clinicians because the…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/vaccine-developed-for.jpg",
-   "id": "3ff366ee068b"
-  },
-  {
-   "title": "Greenphilia: Human attraction to greenery may be distorting global conservation efforts",
-   "url": "https://phys.org/news/2026-12-greenphilia-human-greenery-distorting-global.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-18T21:00:03Z",
-   "summary": "While global efforts to protect biodiversity have been consistently increasing in recent decades, not all ecosystems receive the same degree of attention and funding. Forests hold an undeniably prominent place in conservation programs and…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/greenphilia-human-attr.jpg",
-   "id": "cde70687f0eb"
-  },
-  {
-   "title": "Birds may use ants as a natural defense against parasites",
-   "url": "https://phys.org/news/2026-12-birds-ants-natural-defense-parasites.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-18T20:40:03Z",
-   "summary": "In the wild, the impact of infection with harmful viruses, bacteria and parasites has encouraged the evolution of self-medication and preventive medication in organisms. Anting, the application of ants or ant substitutes to plumage, has…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/functions-of-anting-be.jpg",
-   "id": "6b95cc4ed6bf"
-  },
-  {
-   "title": "Artificial cells learn to release their own products as droplets without rupturing",
-   "url": "https://phys.org/news/2026-12-artificial-cells-products-droplets-rupturing.html",
-   "source": "Phys.org",
-   "topic": "Biology",
-   "date": "2026-12-18T20:00:08Z",
-   "summary": "Living cells continuously manufacture, package and release molecules such as proteins and nucleic acids. To accomplish this, they rely on highly complex molecular machinery that transports cargo across cellular membranes. Recreating such…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artificial-cells-learn.jpg",
-   "id": "f961c3a6ad19"
-  },
-  {
    "title": "Sugar and collagen: The chemistry of aging",
    "url": "https://medicalxpress.com/news/2026-12-sugar-collagen-chemistry-aging.html",
    "source": "Medical Xpress",
@@ -508,66 +866,6 @@
    "summary": "Collagen has become a buzzword in the health and beauty industries, with supplements promising everything from younger-looking skin to healthier joints. But one factor that influences how collagen functions is the sugar already circulating…",
    "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cucumber-eyes.jpg",
    "id": "8215effc997f"
-  },
-  {
-   "title": "CDC director announces some laid-off employees are returning to agency",
-   "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-18T15:27:03Z",
-   "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
-   "image": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2286228706-1024x576.jpg",
-   "id": "183657667962"
-  },
-  {
-   "title": "Microneedles in wound patches beat bacteria lurking in deep wounds",
-   "url": "https://medicalxpress.com/news/2026-12-microneedles-wound-patches-bacteria-lurking.html",
-   "source": "Medical Xpress",
-   "topic": "Biology",
-   "date": "2026-12-18T15:00:04Z",
-   "summary": "A new wound patch containing hundreds of tiny, dissolvable needles, developed by Flinders University researchers, could help detect infections sooner and treat them more effectively. This development comes because bacteria can hide within…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/microneedles-in-wound.jpg",
-   "id": "14023f8db0ee"
-  },
-  {
-   "title": "What to expect in biotech in 2027",
-   "url": "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Medicines",
-   "date": "2026-12-18T14:56:13Z",
-   "summary": "What's in store for biotech in 2027? Our hosts give their predictions on this week's episode of the \"Readout LOUD\" podcast.",
-   "image": "https://www.statnews.com/wp-content/uploads/2024/07/ROL_Rectangle-1024x576.jpg",
-   "id": "f773f9202632"
-  },
-  {
-   "title": "First US cardio-dermatology program targets gap in heart disease prevention",
-   "url": "https://www.healio.com/news/dermatology/20261216/first-us-cardiodermatology-program-targets-gap-in-heart-disease-prevention",
-   "source": "Healio Dermatology",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-18T14:00:00Z",
-   "summary": "UT Southwestern has opened the first cardio-dermatology program in the country, dedicated to diagnosing and treating cardiac disease in people with inflammatory skin conditions. Evidence shows that people with inflammatory skin conditions…",
-   "image": "https://www.healio.com/~/media/slack-news/dermatology/misc/infographics/2026/12_december/derm1226weberqagraphic01.jpg?w=300",
-   "id": "9dc5b2bff7e0"
-  },
-  {
-   "title": "Scientists reveal the hidden cost of losing weight too quickly",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-18T13:09:37Z",
-   "summary": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet…",
-   "image": "",
-   "id": "b82add0f9a53"
-  },
-  {
-   "title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
-   "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
-   "source": "STAT",
-   "topic": "Biology",
-   "date": "2026-12-18T13:00:55Z",
-   "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern.",
-   "image": "https://www.statnews.com/wp-content/uploads/2025/06/AI_journals-1024x576.jpg",
-   "id": "2123f1adfdb6"
   },
   {
    "title": "AI could spot early signs of Alzheimer’s in under a minute",
@@ -620,66 +918,6 @@
    "id": "43560fdc0124"
   },
   {
-   "title": "What's your diagnosis? 1-year-old with genital swelling after surgery",
-   "url": "https://www.healio.com/news/pediatrics/20261217/1yearold-with-genital-swelling-after-surgery",
-   "source": "Healio Dermatology",
-   "topic": "Hospitals and care",
-   "date": "2026-12-17T17:58:00Z",
-   "summary": "A previously healthy 13-month-old boy is noted by his mother to have some irritability that is apparently related to some swelling and erythema of his scrotum during a diaper change. The history of this problem appears to be related to…",
-   "image": "https://www.healio.com/~/media/slack-news/pediatrics/misc/wyd/2026/12_december/ped1226wyd_graphic_01.jpg?w=300",
-   "id": "0a598db73dfa"
-  },
-  {
-   "title": "Partnering in pediatric care key to better eczema management",
-   "url": "https://www.healio.com/news/dermatology/20261216/primary-care-dermatology-partnership-key-to-better-pediatric-eczema-management",
-   "source": "Healio Dermatology",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-17T14:00:00Z",
-   "summary": "Primary care physicians play a critical role in managing pediatric atopic dermatitis, yet the evolving AD treatment landscape and clinical complexity warrant close coordination with dermatology, according to a new consensus statement. The…",
-   "image": "https://www.healio.com/~/media/slack-news/dermatology/misc/infographics/2026/12_december/derm1226burshtein_graphic_01.jpg?w=300",
-   "id": "c6077a89b51f"
-  },
-  {
-   "title": "Covid restrictions caused a major flu strain to go extinct",
-   "url": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-   "source": "New Scientist",
-   "topic": "Hospitals and care",
-   "date": "2026-12-17T13:00:00Z",
-   "summary": "A strain of flu that previously infected millions of people a year appeared to go extinct during the covid-19 pandemic",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324504144.jpg",
-   "id": "56a70b61c509"
-  },
-  {
-   "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-17T12:58:10Z",
-   "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition…",
-   "image": "",
-   "id": "c76a3a5521dc"
-  },
-  {
-   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-17T12:15:25Z",
-   "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism…",
-   "image": "",
-   "id": "4349a8f51f50"
-  },
-  {
-   "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-   "source": "ScienceDaily",
-   "topic": "Biology",
-   "date": "2026-12-17T11:43:09Z",
-   "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how…",
-   "image": "",
-   "id": "ae2ead4d76a3"
-  },
-  {
    "title": "Procter & Gamble to acquire Drmtlgy expanding dermocosmetics presence",
    "url": "https://www.cosmeticsbusiness.com/procter-gamble-to-acquire-drmtlgy-expanding-dermocosmetics",
    "source": "Cosmetics Business",
@@ -688,246 +926,6 @@
    "summary": "Procter & Gamble (P&G) will add Drmtlgy to its portfolio of beauty brands, supporting the professional skin care brand’s research and development in the fast-growing area of dermocosmetics",
    "image": "",
    "id": "b3a06d840036"
-  },
-  {
-   "title": "L’Oréal to acquire 10% stake and board seat in Giorgio Armani Group",
-   "url": "https://www.cosmeticsbusiness.com/loreal-to-acquire-10-stake-giorgio-armani-group",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-17T10:38:00Z",
-   "summary": "The French beauty giant will take a minority stake in the Giorgio Armani Group as part of a succession plan outlined by the late designer, with the remaining 5% stake on sale being split between eyewear company EssilorLuxottica and Armani…",
-   "image": "",
-   "id": "832185fc616a"
-  },
-  {
-   "title": "‘No time for public to be complacent on flu’ warns top doctor",
-   "url": "https://www.england.nhs.uk/2026/12/no-time-for-public-to-be-complacent-on-flu-warns-top-doctor/",
-   "source": "NHS England",
-   "topic": "Hospitals and care",
-   "date": "2026-12-17T10:30:31Z",
-   "summary": "The NHS’s top doctor has warned the public not to be complacent about flu, as winter viruses continue to pile pressure on the health service. The number of patients in hospital beds with flu last week was the second highest ever recorded…",
-   "image": "",
-   "id": "2070cfc57ad9"
-  },
-  {
-   "title": "ACTIVON: advancing sustainable ingredient solutions and expanding global ambitions",
-   "url": "https://www.cosmeticsbusiness.com/activon-advancing-sustainable-ingredient-solutions-and-expanding-global",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-17T10:06:00Z",
-   "summary": "Building on this foundation, ACTIVON is preparing for a new phase of growth in 2027, driven by portfolio innovation, global expansion, and its commitment to sustainability",
-   "image": "",
-   "id": "346fd35215c8"
-  },
-  {
-   "title": "Estée Lauder partners with Stanford School of Medicine on study to advance skin longevity research",
-   "url": "https://www.cosmeticsbusiness.com/est%C3%A9e-lauder-partners-with-stanford-school-of-medicine",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-17T09:07:00Z",
-   "summary": "Estée Lauder will collaborate with Stanford School of Medicine’s Department of Dermatology on a new 12-month study that will seek to further understand how skin ages at the molecular level to advance research in the area of skin longevity",
-   "image": "",
-   "id": "5c3ea0f7d1c6"
-  },
-  {
-   "title": "Olive Young to open third US store as retailer ramps up plans to crack America",
-   "url": "https://www.cosmeticsbusiness.com/olive-young-to-open-third-us-store",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-17T09:00:00Z",
-   "summary": "The K-beauty retailer’s third US store at Irvine Spectrum Center in California opens this month as Olive Young accelerates its strategy to meet the growing demand among American beauty consumers for K-beauty",
-   "image": "",
-   "id": "17f910c58308"
-  },
-  {
-   "title": "Cosmetics Business picks: 16 of our favourite beauty launches from 2026",
-   "url": "https://www.cosmeticsbusiness.com/cosmetics-business-our-favourite-beauty-launches-2026",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-17T09:00:00Z",
-   "summary": "From new SPFs from Clinique and Medicube, to new launches for man and dog by Jo Malone London and a hair growth-boosting LED baseball cap by Arq, Cosmetics Business’s editorial team reveal their favourite beauty launches from 2026",
-   "image": "",
-   "id": "b4540dcf6f02"
-  },
-  {
-   "title": "Celebrities back NHS campaign as 1 in 3 admit to avoidable A&E visit",
-   "url": "https://www.england.nhs.uk/2026/12/celebrities-back-nhs-campaign-as-1-in-3-admit-avoidable-ae-visit/",
-   "source": "NHS England",
-   "topic": "Hospitals and care",
-   "date": "2026-12-17T08:29:26Z",
-   "summary": "Celebrities are backing a new NHS campaign after survey data revealed that 3 in 10 adults (30%) report they could have avoided a visit to A&E in the last year by using a different NHS service in hindsight. The campaign launches as the NHS…",
-   "image": "",
-   "id": "8191a9335cf9"
-  },
-  {
-   "title": "Fragrance in 2027: the rise of perfume as skin care and jewellery",
-   "url": "https://www.cosmeticsbusiness.com/fragrance-in-2027-the-rise-of-perfume-as",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-17T06:34:00Z",
-   "summary": "The way we wear fragrance is evolving, and in 2027 perfume will double as a skin care gesture, a portable accessory or a piece of jewellery, writes Louise Whitbread",
-   "image": "",
-   "id": "3df1439a7612"
-  },
-  {
-   "title": "Multi-organ aging signatures induced by long-term high-fat diet in male mice",
-   "url": "https://www.nature.com/articles/s43587-026-01285-x",
-   "source": "Nature Aging",
-   "topic": "Longevity",
-   "date": "2026-12-17T00:00:00Z",
-   "summary": "Nature Aging, Published online: 17 December 2026; doi:10.1038/s43587-026-01285-x The authors find that a long-term high-fat diet in male mice is associated with multi-organ aging through two parallel pathways, immunoglobulin…",
-   "image": "",
-   "id": "98e97f3584bb"
-  },
-  {
-   "title": "Tamiflu may worsen survival among people who are critically ill with flu",
-   "url": "https://www.newscientist.com/article/2604930-tamiflu-may-worsen-survival-among-people-who-are-critically-ill-with-flu/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-   "source": "New Scientist",
-   "topic": "Medicines",
-   "date": "2026-12-16T23:30:00Z",
-   "summary": "The drug oseltamivir, better known as Tamiflu, has been tested on people who are critically ill with flu for the first time, and the results suggest it may worsen survival",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324310808.jpg",
-   "id": "715cace583f2"
-  },
-  {
-   "title": "House overwhelmingly passes healthcare reform package",
-   "url": "https://www.healio.com/news/primary-care/20261216/house-overwhelmingly-passes-healthcare-reform-package",
-   "source": "Healio Dermatology",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-16T17:16:30Z",
-   "summary": "The U.S. House has passed a new healthcare reform package, sending the legislation to the Senate days before Congress is scheduled to recess for its end-of-year break. The bipartisan Health Care Extenders and Improvement Act overwhelmingly…",
-   "image": "https://www.healio.com/~/media/slack-news/stock-images/nephrology/d/doctors-collaborating_166747649.jpeg?w=300",
-   "id": "188aba539193"
-  },
-  {
-   "title": "Cast aside fear of failure to thrive as young ophthalmologists",
-   "url": "https://www.healio.com/news/ophthalmology/20261216/steeped-insights-cast-aside-fear-of-failure-to-thrive-as-young-ophthalmologists",
-   "source": "Healio Dermatology",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-16T16:53:19Z",
-   "summary": "While navigating an early career in ophthalmology, fear of failure may play a role in keeping young women from using their voices. However, speaking their minds and believing in their words will clear the way for new opportunities. “I…",
-   "image": "https://www.healio.com/~/media/slack-news/ophthalmology/misc/video-images/2026/osn1126_wio_steepedinsights6_og.jpg?w=300",
-   "id": "f22e486377be"
-  },
-  {
-   "title": "Arbelle introduces Makeup Look Try-On to drive multi-product purchases",
-   "url": "https://www.cosmeticsbusiness.com/arbelle-introduces-makeup-look-try-on-to-drive",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-16T14:18:00Z",
-   "summary": "With Arbelle's latest addition to its Virtual Try-On solution – the Full Makeup Look Try-On – beauty brands can create shoppable makeup looks using products from their own catalogue",
-   "image": "",
-   "id": "a397c9c51ec2"
-  },
-  {
-   "title": "Beyond innovation: Revieve's new Beauty Playbook sets the strategic agenda for 2027 and beyond",
-   "url": "https://www.cosmeticsbusiness.com/beyond-innovation-revieve-s-new-beauty-playbook-sets-the",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-16T12:55:00Z",
-   "summary": "From responsible AI and consumer psychology to connected retail and precision formulation, the report explores where beauty businesses should focus their next wave of investment",
-   "image": "",
-   "id": "abafc1cd8c8e"
-  },
-  {
-   "title": "Gorgeous Retail Group launches e-commerce accelerator: Propel by GRG",
-   "url": "https://www.cosmeticsbusiness.com/gorgeous-retail-group-launches-e-commerce-accelerator-propel",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-16T11:56:00Z",
-   "summary": "The new e-commerce accelerator helps brands grow confidently and at pace across marketplaces - “Marketplaces are changing retail”",
-   "image": "",
-   "id": "ec65363d0e41"
-  },
-  {
-   "title": "Matrixyl has a second life outside the jar, and peptide skincare brands should pay attention",
-   "url": "https://www.cosmeticsbusiness.com/matrixyl-has-a-second-life-outside-the-jar",
-   "source": "Cosmetics Business",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-16T11:53:00Z",
-   "summary": "For more than twenty years, palmitoyl pentapeptide-4 has been a familiar name in anti-ageing skincare, but its growing presence in the research peptide market brings new opportunities and risks for brands",
-   "image": "",
-   "id": "c9ea4e272dbf"
-  },
-  {
-   "title": "Tirzepatide plus ixekizumab improves psoriatic arthritis outcomes",
-   "url": "https://www.healio.com/news/rheumatology/20261215/tirzepatide-plus-ixekizumab-improves-psoriatic-arthritis-disease-control-through-52-weeks",
-   "source": "Healio Dermatology",
-   "topic": "Medicines",
-   "date": "2026-12-16T10:30:00Z",
-   "summary": "ORLANDO — Tirzepatide plus ixekizumab improved disease control and metabolic outcomes at 52 weeks in patients with psoriatic arthritis and overweight or obesity, according to data presented at ACR Convergence. “Even with our best…",
-   "image": "https://www.healio.com/~/media/slack-news/rheumatology/misc/infographics/2026/rh1126acr_merola3_graphic_01.jpg?w=300",
-   "id": "678153d83665"
-  },
-  {
-   "title": "Heat therapy has become the hot new thing for a healthy life",
-   "url": "https://www.newscientist.com/article/2596415-heat-therapy-has-become-the-hot-new-thing-for-a-healthy-life/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS",
-   "source": "New Scientist",
-   "topic": "Longevity",
-   "date": "2026-12-16T10:00:00Z",
-   "summary": "Good things happen to our bodies when we get hot, which can lower the risk of heart attacks and Alzheimer’s disease – and might even help us prepare for dangerous heatwaves",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318482262_81efd2.jpg",
-   "id": "2ca85fdf2f60"
-  },
-  {
-   "title": "Refined score reliably measures eczema severity on hands and feet",
-   "url": "https://medicalxpress.com/news/2026-12-refined-score-reliably-eczema-severity.html",
-   "source": "Medical Xpress",
-   "topic": "Cosmetics and skin",
-   "date": "2026-12-16T03:20:04Z",
-   "summary": "A refined version of the modified Total Lesion Sign Score (mTLSS) is reliable for assessing the severity of hand and/or foot (HF) eczema, according to a study published online Dec. 4 in the British Journal of Dermatology.",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/eczema.jpg",
-   "id": "4833f80d6b42"
-  },
-  {
-   "title": "NHS calls ‘last orders’ for drug prescriptions ahead of Christmas",
-   "url": "https://www.england.nhs.uk/2026/12/nhs-calls-last-orders-for-drug-prescriptions-ahead-of-christmas/",
-   "source": "NHS England",
-   "topic": "Medicines",
-   "date": "2026-12-16T00:01:46Z",
-   "summary": "The NHS is reminding people to order their repeat prescriptions by Thursday 17 December to ensure they don’t run out of the medicines they need over Christmas. Last December saw a surge in urgent repeat prescription requests, with nearly…",
-   "image": "",
-   "id": "f9ca822fba96"
-  },
-  {
-   "title": "DNA methylation mediates the link between aging and Alzheimer’s neuropathology in the human prefrontal cortex",
-   "url": "https://www.nature.com/articles/s43587-026-01284-y",
-   "source": "Nature Aging",
-   "topic": "Longevity",
-   "date": "2026-12-16T00:00:00Z",
-   "summary": "Nature Aging, Published online: 16 December 2026; doi:10.1038/s43587-026-01284-y Through the China Brain Multi-omics Atlas Project, Zhou, Zhai, Fang and colleagues generate a lifespan DNA methylation atlas of the human prefrontal cortex…",
-   "image": "",
-   "id": "02107612142d"
-  },
-  {
-   "title": "Early allergen introduction reduced sensitization but not diagnosed food allergy at age 7, study finds",
-   "url": "https://medicalxpress.com/news/2026-12-early-allergen-introduction-sensitization-food.html",
-   "source": "Medical Xpress",
-   "topic": "Hospitals and care",
-   "date": "2026-12-15T22:40:05Z",
-   "summary": "Introducing small amounts of peanut, cow's milk, wheat and egg during infancy did not significantly reduce diagnosed food allergy at 7 years of age in a large Norwegian-Swedish study. However, children offered these foods early had fewer…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/early-allergen-introdu.jpg",
-   "id": "3869038e7eff"
-  },
-  {
-   "title": "FDA approves Galleri multicancer blood test for adults over 50",
-   "url": "https://www.healio.com/news/hematology-oncology/20261215/galleri-wins-landmark-fda-approval-as-first-multicancer-blood-test-for-adults-over-50",
-   "source": "Healio Dermatology",
-   "topic": "Medicines",
-   "date": "2026-12-15T19:55:38Z",
-   "summary": "The FDA has approved the first and only multicancer detection test designed to screen adults aged 50 years and older for more than 50 types of cancer. Galleri (Grail Inc.) is a prescription blood test, which uses a single blood draw to…",
-   "image": "https://www.healio.com/~/media/slack-news/generic-infographics/2023/generic-fda-news.jpg?w=300",
-   "id": "070f569efcb1"
-  },
-  {
-   "title": "Bitopertin reduces painful reactions in people with rare light sensitivity disorder",
-   "url": "https://medicalxpress.com/news/2026-12-bitopertin-painful-reactions-people-rare.html",
-   "source": "Medical Xpress",
-   "topic": "Medicines",
-   "date": "2026-12-15T16:20:08Z",
-   "summary": "People with protoporphyrias—rare, inherited disorders that cause severe sensitivity to light—who received the experimental drug bitopertin were significantly less likely to experience painful episodes triggered by light exposure and had…",
-   "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/avoiding-sunlight.jpg",
-   "id": "fe8d80f54a08"
   }
  ]
 }
